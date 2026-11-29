@@ -1,0 +1,292 @@
+{
+  "schema_version": "3.0",
+  "run_id": "daily-football-2026-11-29-1500-run28",
+  "captured_at_bjt": "2026-11-29T14:59:35+08:00",
+  "timezone": "Asia/Shanghai",
+  "prediction_window_bjt": {
+    "start": "2026-11-29T20:59:35+08:00",
+    "end": "2026-11-30T02:59:35+08:00",
+    "rule": "kickoff between 6 and 12 hours after capture"
+  },
+  "fixtures_in_window": [
+    {
+      "strategy_id": "S01",
+      "competition": "EPL",
+      "home": "布莱顿",
+      "away": "纽卡斯尔联",
+      "kickoff_bjt": "2026-11-29T22:05:00+08:00",
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "Premier League official fixture amendment; soccer schedule source"
+    },
+    {
+      "strategy_id": "S02",
+      "competition": "EPL",
+      "home": "水晶宫",
+      "away": "赫尔城",
+      "kickoff_bjt": "2026-11-29T22:05:00+08:00",
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "Premier League official fixture amendment; soccer schedule source"
+    },
+    {
+      "strategy_id": "S03",
+      "competition": "EPL",
+      "home": "富勒姆",
+      "away": "伯恩茅斯",
+      "kickoff_bjt": "2026-11-29T22:05:00+08:00",
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "Premier League official fixture amendment; soccer schedule source"
+    },
+    {
+      "strategy_id": "S04",
+      "competition": "EPL",
+      "home": "桑德兰",
+      "away": "托特纳姆热刺",
+      "kickoff_bjt": "2026-11-29T22:05:00+08:00",
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "Premier League official fixture amendment; soccer schedule source"
+    },
+    {
+      "strategy_id": "S05",
+      "competition": "EPL",
+      "home": "阿森纳",
+      "away": "曼城",
+      "kickoff_bjt": "2026-11-30T00:30:00+08:00",
+      "kickoff_utc": "2026-11-29T16:30:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "Premier League official fixture amendment; soccer schedule source"
+    },
+    {
+      "strategy_id": "S06",
+      "competition": "LaLiga",
+      "home": "瓦伦西亚",
+      "away": "奥萨苏纳",
+      "kickoff_bjt": "2026-11-29T21:00:00+08:00",
+      "kickoff_utc": "2026-11-29T13:00:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "LaLiga schedule source; local 14:00 CET"
+    },
+    {
+      "strategy_id": "S07",
+      "competition": "LaLiga",
+      "home": "拉科鲁尼亚",
+      "away": "巴塞罗那",
+      "kickoff_bjt": "2026-11-29T23:15:00+08:00",
+      "kickoff_utc": "2026-11-29T15:15:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "LaLiga schedule source; local 16:15 CET"
+    },
+    {
+      "strategy_id": "S08",
+      "competition": "LaLiga",
+      "home": "塞尔塔",
+      "away": "比利亚雷亚尔",
+      "kickoff_bjt": "2026-11-30T01:30:00+08:00",
+      "kickoff_utc": "2026-11-29T17:30:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "LaLiga schedule source; local 18:30 CET"
+    },
+    {
+      "strategy_id": "S09",
+      "competition": "SerieA",
+      "home": "萨索洛",
+      "away": "那不勒斯",
+      "kickoff_bjt": "2026-11-29T22:00:00+08:00",
+      "kickoff_utc": "2026-11-29T14:00:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "Serie A schedule and match preview"
+    },
+    {
+      "strategy_id": "S10",
+      "competition": "SerieA",
+      "home": "罗马",
+      "away": "蒙扎",
+      "kickoff_bjt": "2026-11-30T01:00:00+08:00",
+      "kickoff_utc": "2026-11-29T17:00:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "Serie A schedule and match preview"
+    },
+    {
+      "strategy_id": "S11",
+      "competition": "Bundesliga",
+      "home": "弗赖堡",
+      "away": "RB莱比锡",
+      "kickoff_bjt": "2026-11-29T22:30:00+08:00",
+      "kickoff_utc": "2026-11-29T14:30:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "Bundesliga schedule; official probable-team page"
+    },
+    {
+      "strategy_id": "S12",
+      "competition": "Bundesliga",
+      "home": "霍芬海姆",
+      "away": "奥格斯堡",
+      "kickoff_bjt": "2026-11-30T00:30:00+08:00",
+      "kickoff_utc": "2026-11-29T16:30:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "Bundesliga schedule; DFB data center"
+    },
+    {
+      "strategy_id": "S13",
+      "competition": "Bundesliga",
+      "home": "多特蒙德",
+      "away": "勒沃库森",
+      "kickoff_bjt": "2026-11-30T02:30:00+08:00",
+      "kickoff_utc": "2026-11-29T18:30:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "Bundesliga schedule; official probable-team page"
+    },
+    {
+      "strategy_id": "S14",
+      "competition": "Ligue1",
+      "home": "欧塞尔",
+      "away": "马赛",
+      "kickoff_bjt": "2026-11-29T22:00:00+08:00",
+      "kickoff_utc": "2026-11-29T14:00:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "Ligue 1 schedule"
+    },
+    {
+      "strategy_id": "S15",
+      "competition": "Ligue1",
+      "home": "图卢兹",
+      "away": "雷恩",
+      "kickoff_bjt": "2026-11-30T00:15:00+08:00",
+      "kickoff_utc": "2026-11-29T16:15:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "Ligue 1 schedule"
+    },
+    {
+      "strategy_id": "S16",
+      "competition": "Scottish Premiership",
+      "home": "哈茨",
+      "away": "凯尔特人",
+      "kickoff_bjt": "2026-11-29T23:00:00+08:00",
+      "kickoff_utc": "2026-11-29T15:00:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "Scottish Premiership fixture listing"
+    },
+    {
+      "strategy_id": "S17",
+      "competition": "Primeira Liga",
+      "home": "吉尔维森特",
+      "away": "埃斯托里尔",
+      "kickoff_bjt": "2026-11-30T02:00:00+08:00",
+      "kickoff_utc": "2026-11-29T18:00:00Z",
+      "schedule_status": "time_conflict",
+      "source_note": "Two sources show 18:00 UTC; one listing labels 19:00 local. Both conversions remain inside the prediction window; confirm official league kickoff before final pre-match refresh."
+    },
+    {
+      "strategy_id": "S18",
+      "competition": "Saudi First Division",
+      "home": "阿尔萨克尔",
+      "away": "阿尔奥鲁巴",
+      "kickoff_bjt": "2026-11-29T22:50:00+08:00",
+      "kickoff_utc": "2026-11-29T14:50:00Z",
+      "schedule_status": "confirmed",
+      "source_note": "Saudi local kickoff 17:50 UTC+3"
+    }
+  ],
+  "out_of_window": [
+    {
+      "competition": "EPL",
+      "home": "埃弗顿",
+      "away": "利物浦",
+      "kickoff_bjt": "2026-11-29T20:00:00+08:00",
+      "reason": "距采集约5小时，少于6小时"
+    },
+    {
+      "competition": "SerieA",
+      "home": "乌迪内斯",
+      "away": "佛罗伦萨",
+      "kickoff_bjt": "2026-11-29T19:30:00+08:00",
+      "reason": "距采集约4小时30分，少于6小时"
+    },
+    {
+      "competition": "Championship",
+      "home": "斯旺西",
+      "away": "卡迪夫城",
+      "kickoff_bjt": "2026-11-29T20:00:00+08:00",
+      "reason": "距采集约5小时，少于6小时"
+    },
+    {
+      "competition": "Bundesliga",
+      "home": "霍芬海姆",
+      "away": "奥格斯堡",
+      "kickoff_bjt": "2026-11-30T00:30:00+08:00",
+      "reason": "此项实际在窗口内，已列入S12；不得重复排除"
+    },
+    {
+      "competition": "Bundesliga",
+      "home": "多特蒙德",
+      "away": "勒沃库森",
+      "kickoff_bjt": "2026-11-30T02:30:00+08:00",
+      "reason": "此项实际在窗口内，已列入S13；不得重复排除"
+    },
+    {
+      "competition": "LaLiga",
+      "home": "皇家社会",
+      "away": "塞维利亚",
+      "kickoff_bjt": "2026-11-30T04:00:00+08:00",
+      "reason": "距采集约13小时，超过12小时"
+    },
+    {
+      "competition": "SerieA",
+      "home": "科莫",
+      "away": "尤文图斯",
+      "kickoff_bjt": "2026-11-30T03:45:00+08:00",
+      "reason": "距采集约12小时45分，超过12小时"
+    },
+    {
+      "competition": "Ligue1",
+      "home": "里昂",
+      "away": "摩纳哥",
+      "kickoff_bjt": "2026-11-30T03:45:00+08:00",
+      "reason": "距采集约12小时45分，超过12小时"
+    },
+    {
+      "competition": "Primeira Liga",
+      "home": "波尔图",
+      "away": "葡萄牙体育",
+      "kickoff_bjt": "2026-11-30T04:30:00+08:00",
+      "reason": "距采集约13小时30分，超过12小时"
+    },
+    {
+      "competition": "K League 1",
+      "home": "蔚山HD",
+      "away": "全北现代",
+      "kickoff_bjt": "2026-11-29T13:00:00+08:00",
+      "reason": "已开赛，早于预测窗口"
+    },
+    {
+      "competition": "K League 1",
+      "home": "仁川联",
+      "away": "江原FC",
+      "kickoff_bjt": "2026-11-29T15:30:00+08:00",
+      "reason": "距采集不足1小时，少于6小时"
+    },
+    {
+      "competition": "J1 League",
+      "home": "川崎前锋",
+      "away": "大阪钢巴",
+      "kickoff_bjt": "2026-11-29T14:00:00+08:00",
+      "reason": "官方赛程显示已开赛"
+    }
+  ],
+  "notes": [
+    "All kickoff times are normalized to Asia/Shanghai. European local 29 Nov evening fixtures may fall on 30 Nov BJT.",
+    "The current J1 and K League fixtures are already live or less than six hours away; none entered this prediction window.",
+    "No fixture was predicted outside the 6-12 hour window."
+  ],
+  "sources": [
+    "https://www.premierleague.com/en/news/4725574",
+    "https://www.theguardian.com/football/fixtures/2026/Nov/29",
+    "https://www.jleague.jp/en/j1/match/",
+    "https://gotifo.com/competitions/k-league-1-51",
+    "https://saudimatches.com/matches/al-saqer-vs-al-orubah-2026-11-29/",
+    "https://www.betgps.com/portugal-primeira-liga/2026-11-29-gil-vicente-vs-estoril"
+  ]
+}
