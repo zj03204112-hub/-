@@ -1,0 +1,81 @@
+{
+  "schema_version": "3.0",
+  "supersedes": "run-summary-v2.json",
+  "run_id": "daily-football-2026-11-29-1000-run27",
+  "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+  "iso_week": "2026-W48",
+  "review": {
+    "confirmed_finished_matches": 47,
+    "prediction_snapshots": 15,
+    "no_snapshot_matches": 32,
+    "metrics": {
+      "hda_hits": 8,
+      "hda_selected": 14,
+      "hda_accuracy_selected": 0.5714285714,
+      "hda_accuracy_including_abstention": 0.5333333333,
+      "score1_hits": 1,
+      "score2_hits": 0,
+      "htft_hits": 2,
+      "brier_score": 0.5964769367,
+      "log_loss": 0.9980563344,
+      "actual_draws": 3,
+      "top_probability_draws": 0,
+      "actual_total_goals_4plus": 7,
+      "candidate_scores_4plus": 0
+    },
+    "official_jczq_verified": 0,
+    "handicap_results_verified": 0,
+    "risk_hit_scored": 0
+  },
+  "fixtures": {
+    "total": 57,
+    "nov29": {
+      "total": 39,
+      "finished": 16,
+      "scheduled": 23
+    },
+    "nov30": {
+      "total": 18,
+      "scheduled": 16,
+      "postponement_conflict": 2
+    }
+  },
+  "xg": {
+    "supplier_records": 98,
+    "unique_matches_with_xg": 94,
+    "missing_matches": 20,
+    "tracked_matches": 114,
+    "coverage_rate": 0.8245614035087719,
+    "team_week_rows": 236,
+    "provider_estimated_team_rows": 196,
+    "missing_team_rows": 40,
+    "team_week_aggregate_rows": 236,
+    "measured_xg": 0,
+    "own_model_estimate": 0,
+    "postmatch_to_prematch_leakage": 0
+  },
+  "missing": {
+    "official_jczq": "15/15预测场次缺少官方真实让球盘口及时间戳",
+    "lineups": "官方首发尚未确认",
+    "sqlite": "数据库未连接/未写入",
+    "internal_ids": "team_id/competition_id/match_id映射未完成"
+  },
+  "protection": {
+    "v5_1_modified": false,
+    "frozen_validation_sample_modified": false,
+    "historical_predictions_overwritten": false,
+    "historical_xg_snapshots_overwritten": false
+  },
+  "archive": {
+    "repository": "zj03204112-hub/-",
+    "branch": "automation/daily-football-2026-11-29-1000-run27",
+    "readback_status": "verified",
+    "verified_files": 10,
+    "previous_branch_head": "5e8fbd0ac7c45aac8a31e6ac5f1d088cd2c7b550",
+    "not_merged": true,
+    "branch_divergence_from_main": {
+      "ahead_by": 101,
+      "behind_by": 12
+    }
+  }
+}
