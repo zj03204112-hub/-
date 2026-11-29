@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+  "repository": "zj03204112-hub/-",
+  "branch": "automation/daily-football-2026-11-29-1000-run27",
+  "verification": "GitHub contents readback completed successfully; every listed file parsed as JSON.",
+  "verified_files": [
+    "archive/2026/11/29/10-00/review/2026-11-28-results-review-v3.json",
+    "archive/2026/11/29/10-00/markets/official-jczq-audit-2026-11-28-v1.json",
+    "archive/2026/11/29/10-00/fixtures/bjt-29-30-refresh-v2.json",
+    "archive/2026/11/29/10-00/xg/2026-W48/postmatch-match-records-v4.json",
+    "archive/2026/11/29/10-00/xg/2026-W48/by-team/team-week-snapshots-v3.json",
+    "archive/2026/11/29/10-00/xg/2026-W48/by-team/team-week-aggregates-v1.json",
+    "archive/2026/11/29/10-00/audit/source-register-v1.json",
+    "archive/2026/11/29/10-00/audit/week-coverage-audit-v1.json",
+    "archive/2026/11/29/10-00/by-competition-type/index-v2.json",
+    "archive/2026/11/29/10-00/audit/run-summary-v2.json",
+    "archive/2026/11/29/10-00/audit/run-summary-v3.json"
+  ],
+  "key_checks": {
+    "review_matches": 47,
+    "prediction_snapshots": 15,
+    "fixture_count": 57,
+    "xg_records": 98,
+    "xg_unique_matches": 94,
+    "xg_missing_matches": 20,
+    "team_week_rows": 236,
+    "team_week_aggregate_rows": 236
+  },
+  "model_protection": {
+    "v5_1_modified": false,
+    "frozen_validation_sample_modified": false
+  }
+}
