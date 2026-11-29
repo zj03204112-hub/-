@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+  "sources": [
+    {
+      "name": "xGoalsPro xG Daily",
+      "url": "https://xgoalspro.com/football/xg-daily/",
+      "source_refs": [
+        "turn174934view1",
+        "turn134126view4",
+        "turn134126view5",
+        "turn134126view6",
+        "turn134126view7",
+        "turn134126view8",
+        "turn134126view9",
+        "turn208172view0",
+        "turn208172view1",
+        "turn208172view2",
+        "turn208172view3",
+        "turn208172view4",
+        "turn208172view5",
+        "turn208172view6",
+        "turn208172view7",
+        "turn208172view8"
+      ],
+      "purpose": "赛果交叉核验及比赛级赛后xG finished",
+      "records_added": 45,
+      "data_type": "supplier_model_estimate",
+      "measured": false,
+      "notes": "只记录赛后chance-model xG finished；页面中的pre-match preview xG未作为赛后输入。"
+    },
+    {
+      "name": "DFB Datencenter",
+      "url": "https://datencenter.dfb.de/en/data-center/2-bundesliga/2026-2027/13/2419421",
+      "source_refs": [
+        "turn839844search6"
+      ],
+      "purpose": "海登海姆-纽伦堡完赛比分核验"
+    },
+    {
+      "name": "J.League official",
+      "url": "https://www.jleague.jp/en/match/j1/2026/1128/",
+      "source_refs": [
+        "turn246450view0"
+      ],
+      "purpose": "日职J1五场赛果及赛程核验"
+    },
+    {
+      "name": "K League result sources",
+      "url": null,
+      "source_refs": [
+        "turn118223search11",
+        "turn118223search1",
+        "turn118223search3",
+        "turn118223search0"
+      ],
+      "purpose": "韩职K League 1四场赛果核验"
+    },
+    {
+      "name": "FIFA U17 World Cup",
+      "url": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026",
+      "source_refs": [
+        "turn783386search3"
+      ],
+      "purpose": "U17赛事赛果交叉核验"
+    },
+    {
+      "name": "Primeira Liga fixture/results",
+      "url": null,
+      "source_refs": [
+        "turn945732search14"
+      ],
+      "purpose": "葡超赛程及维多利亚-埃斯特雷拉赛果"
+    },
+    {
+      "name": "Eliteserien fixture/results",
+      "url": null,
+      "source_refs": [
+        "turn945732search15",
+        "turn208172view8"
+      ],
+      "purpose": "挪超赛程及罗森博格-莫尔德赛果/xG"
+    },
+    {
+      "name": "Saudi First Division schedule",
+      "url": null,
+      "source_refs": [
+        "turn172863search12",
+        "turn172863search3"
+      ],
+      "purpose": "沙特甲级赛程及延期冲突核验"
+    },
+    {
+      "name": "A-League schedule update",
+      "url": null,
+      "source_refs": [
+        "turn172863search14"
+      ],
+      "purpose": "Wellington Phoenix-Adelaide United改期至12月6日"
+    },
+    {
+      "name": "Premier League fixtures",
+      "url": null,
+      "source_refs": [
+        "turn160066search6"
+      ],
+      "purpose": "11月29-30日英超赛程"
+    },
+    {
+      "name": "Bundesliga fixtures",
+      "url": null,
+      "source_refs": [
+        "turn160066search14"
+      ],
+      "purpose": "11月29-30日德甲赛程"
+    },
+    {
+      "name": "Serie A fixtures",
+      "url": null,
+      "source_refs": [
+        "turn945732search13"
+      ],
+      "purpose": "11月29-30日意甲赛程"
+    },
+    {
+      "name": "LaLiga fixtures",
+      "url": null,
+      "source_refs": [
+        "turn160066search13"
+      ],
+      "purpose": "11月29-30日西甲赛程"
+    },
+    {
+      "name": "Ligue 1 fixtures",
+      "url": null,
+      "source_refs": [
+        "turn160066search12"
+      ],
+      "purpose": "11月29-30日法甲赛程"
+    }
+  ],
+  "source_quality_notes": [
+    "所有xG均标为供应商模型估算，不称为实测xG。",
+    "xGoalsPro同一页面中的赛前preview与赛后finished值严格区分。",
+    "官方竞彩真实让球盘口未取得，第三方亚洲盘未替代。",
+    "赛程时区均保存UTC及北京时间；JST/KST、CET、UTC和沙特当地时间分别换算。"
+  ]
+}
