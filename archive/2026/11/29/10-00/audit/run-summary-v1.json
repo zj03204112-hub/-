@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "run_id": "daily-football-2026-11-29-1000-run27",
+  "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+  "iso_week": "2026-W48",
+  "review": {
+    "confirmed_finished_matches": 47,
+    "prediction_snapshots": 15,
+    "no_snapshot_matches": 32,
+    "metrics": {
+      "prediction_snapshots_reviewed": 15,
+      "hda_selected": 14,
+      "hda_hits": 8,
+      "hda_accuracy_selected": 0.5714285714285714,
+      "hda_accuracy_including_abstention": 0.5333333333333333,
+      "hda_abstentions": 1,
+      "score1_hits": 1,
+      "score1_accuracy": 0.06666666666666667,
+      "score2_hits": 0,
+      "score2_accuracy": 0,
+      "htft_hits": 2,
+      "htft_accuracy": 0.13333333333333333,
+      "brier_score": 0.5964769366788764,
+      "log_loss": 0.998056334436564,
+      "actual_draws": 3,
+      "top_probability_draws": 0,
+      "actual_matches_total_goals_4plus": 7,
+      "candidate_score_count": 30,
+      "candidate_scores_total_goals_4plus": 0,
+      "official_jczq_verified": 0,
+      "handicap_results_verified": 0,
+      "risk_hit_scored": 0
+    },
+    "official_jczq_verified": 0,
+    "handicap_results_verified": 0,
+    "risk_hit_scored": 0,
+    "review_file": "archive/2026/11/29/10-00/review/2026-11-28-results-review-v3.json"
+  },
+  "fixtures": {
+    "total": 57,
+    "nov29": {
+      "total": 39,
+      "finished": 16,
+      "scheduled": 23
+    },
+    "nov30": {
+      "total": 18,
+      "scheduled": 16,
+      "postponement_conflict": 2
+    },
+    "file": "archive/2026/11/29/10-00/fixtures/bjt-29-30-refresh-v2.json"
+  },
+  "xg": {
+    "supplier_records": 98,
+    "unique_matches_with_xg": 94,
+    "missing_matches": 20,
+    "tracked_matches": 114,
+    "coverage_rate": 0.8245614035087719,
+    "team_week_rows": 236,
+    "team_week_aggregate_rows": 236,
+    "measured_xg": 0,
+    "own_model_estimate": 0,
+    "postmatch_to_prematch_leakage": 0,
+    "records_file": "archive/2026/11/29/10-00/xg/2026-W48/postmatch-match-records-v4.json",
+    "team_snapshot_file": "archive/2026/11/29/10-00/xg/2026-W48/by-team/team-week-snapshots-v3.json",
+    "aggregate_file": "archive/2026/11/29/10-00/xg/2026-W48/by-team/team-week-aggregates-v1.json"
+  },
+  "missing": {
+    "official_jczq": "15/15预测场次缺失官方真实盘口与时间戳",
+    "starting_lineups": "赛程刷新阶段尚无官方首发",
+    "referee": "多场未取得任命",
+    "weather": "多场缺少球场级开球时段天气",
+    "sqlite": "未连接/未写入",
+    "internal_ids": "team_id/competition_id/match_id映射未完成"
+  },
+  "protection": {
+    "v5_1_modified": false,
+    "frozen_validation_sample_modified": false,
+    "historical_predictions_overwritten": false,
+    "historical_xg_snapshots_overwritten": false
+  },
+  "archive": {
+    "repository": "zj03204112-hub/-",
+    "branch": "automation/daily-football-2026-11-29-1000-run27",
+    "files_created": [
+      "review-v1",
+      "review-v2",
+      "review-v3",
+      "jczq-audit-v1",
+      "fixtures-v1",
+      "fixtures-v2",
+      "xg-records-v3",
+      "xg-records-v4",
+      "team-week-snapshots-v3",
+      "team-week-aggregates-v1",
+      "source-register-v1",
+      "week-coverage-audit-v1",
+      "classification-index-v1",
+      "run-summary-v1"
+    ],
+    "readback_pending": true
+  }
+}
