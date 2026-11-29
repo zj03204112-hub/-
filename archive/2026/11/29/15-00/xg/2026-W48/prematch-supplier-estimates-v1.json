@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "captured_at_bjt": "2026-11-29T14:59:35+08:00",
+  "iso_week": "2026-W48",
+  "prematch_inputs_only": true,
+  "postmatch_xg_used_as_prematch_input": false,
+  "supplier_estimates": [
+    {
+      "strategy_id": "S17",
+      "match": "吉尔维森特–埃斯托里尔",
+      "provider": "BetGPS",
+      "home_xg": 1.57,
+      "away_xg": 1,
+      "type": "supplier_model_estimate",
+      "source": "https://www.betgps.com/portugal-primeira-liga/2026-11-29-gil-vicente-vs-estoril",
+      "source_updated": "2026-11-28T08:20:00Z",
+      "not_measured": true
+    },
+    {
+      "strategy_id": "S17",
+      "match": "吉尔维森特–埃斯托里尔",
+      "provider": "Booker",
+      "home_xg": 1.63,
+      "away_xg": 1,
+      "type": "supplier_model_estimate",
+      "source": "https://booker.bet/match/gil-vicente-vs-estoril-prediction-2026-11-29/",
+      "source_updated": null,
+      "not_measured": true
+    }
+  ],
+  "team_level_context": [
+    {
+      "strategy_id": "S09",
+      "match": "萨索洛–那不勒斯",
+      "provider": "PlaymakerStats",
+      "home_team_season_xg_per_game": 1.31,
+      "away_team_season_xg_per_game": 1.85,
+      "type": "team_season_average_not_match_xg",
+      "source": "https://www.playmakerstats.com/news/preview-sassuolo-vs-napoli-team-news-lineups-predictions-serie-a-29-11/1271369"
+    }
+  ],
+  "missing_match_level_prematch_xg": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S18"
+  ],
+  "note": "除S17两家供应商模型估算外，其余比赛没有取得可核验的比赛级赛前供应商xG。自有模型lambda保存在预测文件中，不冒充实测xG或供应商xG。W48早间球队周度快照保持只读。"
+}
