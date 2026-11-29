@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+  "iso_week": "2026-W48",
+  "coverage": {
+    "tracked_matches": 114,
+    "unique_matches_with_supplier_xg": 94,
+    "missing_matches": 20,
+    "coverage_rate": 0.8245614035087719
+  },
+  "provider_breakdown": {
+    "xGoalsPro_new_records": 45,
+    "existing_provider_records": 53,
+    "total_provider_records": 98,
+    "measured_xg_records": 0,
+    "own_model_estimate_records": 0
+  },
+  "team_week": {
+    "rows": 236,
+    "provider_estimated_rows": 196,
+    "missing_rows": 40,
+    "aggregate_rows": 236,
+    "aggregation_recomputable": true,
+    "per90_method": "sum per-match xG/xGA/xGD divided by match count; only 90-minute matches included"
+  },
+  "missing_matches": [
+    {
+      "competition": "FIFA U17 World Cup",
+      "home": "Tajikistan U17",
+      "away": "Senegal U17",
+      "reason": "no free traceable match-level post-match xG source"
+    },
+    {
+      "competition": "FIFA U17 World Cup",
+      "home": "Croatia U17",
+      "away": "Cuba U17",
+      "reason": "no free traceable match-level post-match xG source"
+    },
+    {
+      "competition": "FIFA U17 World Cup",
+      "home": "Colombia U17",
+      "away": "Serbia U17",
+      "reason": "no free traceable match-level post-match xG source"
+    },
+    {
+      "competition": "FIFA U17 World Cup",
+      "home": "Republic of Ireland U17",
+      "away": "Tanzania U17",
+      "reason": "no free traceable match-level post-match xG source"
+    },
+    {
+      "competition": "FIFA U17 World Cup",
+      "home": "Algeria U17",
+      "away": "Dominican Republic U17",
+      "reason": "no free traceable match-level post-match xG source"
+    },
+    {
+      "competition": "FIFA U17 World Cup",
+      "home": "Montenegro U17",
+      "away": "Chile U17",
+      "reason": "no free traceable match-level post-match xG source"
+    },
+    {
+      "competition": "Russian Cup",
+      "home": "Dynamo Moscow",
+      "away": "Fakel Voronezh",
+      "reason": "no free traceable match-level post-match xG source"
+    },
+    {
+      "competition": "FIFA U17 World Cup",
+      "home": "Venezuela U17",
+      "away": "Mexico U17",
+      "reason": "no free traceable match-level post-match xG source"
+    },
+    {
+      "competition": "FIFA U17 World Cup",
+      "home": "Romania U17",
+      "away": "Cameroon U17",
+      "reason": "no free traceable match-level post-match xG source"
+    },
+    {
+      "competition": "Russian First League",
+      "home": "FC Nizhny Novgorod (prediction alias: Volga Olimpiets)",
+      "away": "Tekstilshchik Ivanovo",
+      "reason": "未找到免费、可追溯且明确提供该场比赛级赛后xG的来源；字段留空"
+    },
+    {
+      "competition": "J1 League",
+      "home": "Shimizu S-Pulse",
+      "away": "Urawa Reds",
+      "reason": "未找到免费且可追溯的比赛级赛后xG；现有公开页面仅有赛前预览或该赛事缺少赛后xG覆盖"
+    },
+    {
+      "competition": "J1 League",
+      "home": "Kyoto Sanga",
+      "away": "Cerezo Osaka",
+      "reason": "未找到免费且可追溯的比赛级赛后xG；现有公开页面仅有赛前预览或该赛事缺少赛后xG覆盖"
+    },
+    {
+      "competition": "J1 League",
+      "home": "Kashima Antlers",
+      "away": "Fagiano Okayama",
+      "reason": "未找到免费且可追溯的比赛级赛后xG；现有公开页面仅有赛前预览或该赛事缺少赛后xG覆盖"
+    },
+    {
+      "competition": "J1 League",
+      "home": "Vissel Kobe",
+      "away": "JEF United Chiba",
+      "reason": "未找到免费且可追溯的比赛级赛后xG；现有公开页面仅有赛前预览或该赛事缺少赛后xG覆盖"
+    },
+    {
+      "competition": "J1 League",
+      "home": "Kashiwa Reysol",
+      "away": "Sanfrecce Hiroshima",
+      "reason": "未找到免费且可追溯的比赛级赛后xG；现有公开页面仅有赛前预览或该赛事缺少赛后xG覆盖"
+    },
+    {
+      "competition": "K League 1",
+      "home": "FC Seoul",
+      "away": "Daejeon Hana Citizen",
+      "reason": "未找到免费且可追溯的比赛级赛后xG；现有公开页面仅有赛前预览或该赛事缺少赛后xG覆盖"
+    },
+    {
+      "competition": "K League 1",
+      "home": "FC Anyang",
+      "away": "Jeju United",
+      "reason": "未找到免费且可追溯的比赛级赛后xG；现有公开页面仅有赛前预览或该赛事缺少赛后xG覆盖"
+    },
+    {
+      "competition": "K League 1",
+      "home": "Pohang Steelers",
+      "away": "Gwangju FC",
+      "reason": "未找到免费且可追溯的比赛级赛后xG；现有公开页面仅有赛前预览或该赛事缺少赛后xG覆盖"
+    },
+    {
+      "competition": "K League 1",
+      "home": "Bucheon FC 1995",
+      "away": "Gimcheon Sangmu",
+      "reason": "未找到免费且可追溯的比赛级赛后xG；现有公开页面仅有赛前预览或该赛事缺少赛后xG覆盖"
+    },
+    {
+      "competition": "Primeira Liga",
+      "home": "Vitória Guimarães",
+      "away": "Estrela Amadora",
+      "reason": "未找到免费且可追溯的比赛级赛后xG；现有公开页面仅有赛前预览或该赛事缺少赛后xG覆盖"
+    }
+  ],
+  "leakage_audit": {
+    "postmatch_xg_used_as_same_match_prematch_input": 0,
+    "history_snapshot_overwrite": 0,
+    "provider_mixing": 0
+  },
+  "unresolved_ids": {
+    "team_id": 98,
+    "competition_id": 98,
+    "match_id": 98
+  },
+  "notes": [
+    "所有新增xG均为供应商模型估算，不存在实测xG或自有模型估算记录。",
+    "球队ID、赛事ID、比赛ID仍未完成SQLite映射。",
+    "Venezuela U17-Mexico U17、Romania U17-Cameroon U17、9场J1/K League以及Vitoria Guimaraes-Estrela Amadora缺少可追溯赛后xG。"
+  ]
+}
