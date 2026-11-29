@@ -1,0 +1,69 @@
+{
+  "schema_version": "2.0",
+  "supersedes": "index-v1.json",
+  "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+  "iso_week": "2026-W48",
+  "review_2026_11_28": {
+    "total_confirmed_finished": 47,
+    "by_category": {
+      "domestic_league_core": 19,
+      "domestic_league_other": 26,
+      "national_team_u17": 2,
+      "domestic_cup": 0,
+      "continental_club": 0,
+      "nations_league": 0,
+      "other": 0
+    },
+    "prediction_snapshots": 15,
+    "no_snapshot": 32,
+    "file": "archive/2026/11/29/10-00/review/2026-11-28-results-review-v3.json"
+  },
+  "fixtures_2026_11_29_30": {
+    "total": 57,
+    "by_bjt_date": {
+      "2026-11-29": {
+        "total": 39,
+        "confirmed_finished": 16,
+        "scheduled": 23
+      },
+      "2026-11-30": {
+        "total": 18,
+        "scheduled": 16,
+        "postponement_conflict": 2
+      }
+    },
+    "file": "archive/2026/11/29/10-00/fixtures/bjt-29-30-refresh-v2.json"
+  },
+  "xg_2026_W48": {
+    "supplier_records": 98,
+    "unique_matches_with_xg": 94,
+    "missing_matches": 20,
+    "tracked_matches": 114,
+    "team_week_rows": 236,
+    "team_week_aggregate_rows": 236,
+    "files": [
+      "archive/2026/11/29/10-00/xg/2026-W48/postmatch-match-records-v4.json",
+      "archive/2026/11/29/10-00/xg/2026-W48/by-team/team-week-snapshots-v3.json",
+      "archive/2026/11/29/10-00/xg/2026-W48/by-team/team-week-aggregates-v1.json"
+    ]
+  },
+  "categories": {
+    "domestic_leagues": "archive/2026/11/29/10-00/by-competition-type/domestic-leagues/",
+    "domestic_cups": "archive/2026/11/29/10-00/by-competition-type/domestic-cups/",
+    "continental_clubs": "archive/2026/11/29/10-00/by-competition-type/continental-clubs/",
+    "national_teams": "archive/2026/11/29/10-00/by-competition-type/national-teams/",
+    "nations_league": "archive/2026/11/29/10-00/by-competition-type/nations-league/",
+    "other": "archive/2026/11/29/10-00/by-competition-type/other/"
+  },
+  "files": [
+    "archive/2026/11/29/10-00/review/2026-11-28-results-review-v3.json",
+    "archive/2026/11/29/10-00/markets/official-jczq-audit-2026-11-28-v1.json",
+    "archive/2026/11/29/10-00/fixtures/bjt-29-30-refresh-v2.json",
+    "archive/2026/11/29/10-00/xg/2026-W48/postmatch-match-records-v4.json",
+    "archive/2026/11/29/10-00/xg/2026-W48/by-team/team-week-snapshots-v3.json",
+    "archive/2026/11/29/10-00/xg/2026-W48/by-team/team-week-aggregates-v1.json",
+    "archive/2026/11/29/10-00/audit/source-register-v1.json",
+    "archive/2026/11/29/10-00/audit/week-coverage-audit-v1.json",
+    "archive/2026/11/29/10-00/audit/run-summary-v2.json"
+  ]
+}
