@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.1",
+  "created_at_bjt": "2026-11-30T15:03:03+08:00",
+  "prediction_window_matches": 9,
+  "official_jczq": {
+    "verified_matches": 0,
+    "handicap_values": null,
+    "opening_to_current_series": null,
+    "capture_timestamps": null,
+    "status": "No fixture-level official Chinese Sports Lottery handicap value or timestamp retrieved for any of the nine predictions.",
+    "mapping": "All nine 竞彩让球胜平负 results are unavailable; no third-party Asian handicap substituted; no second score used."
+  },
+  "matches": [
+    {
+      "match": "Lecce-Atalanta",
+      "official_jczq_status": "unavailable",
+      "official_handicap": null,
+      "official_capture_time": null,
+      "mapping_status": "not_computed"
+    },
+    {
+      "match": "Lillestrøm-HamKam",
+      "official_jczq_status": "unavailable",
+      "official_handicap": null,
+      "official_capture_time": null,
+      "mapping_status": "not_computed"
+    },
+    {
+      "match": "Al-Wehda-Al-Najma",
+      "official_jczq_status": "unavailable",
+      "official_handicap": null,
+      "official_capture_time": null,
+      "mapping_status": "not_computed"
+    },
+    {
+      "match": "Al-Adalah-Al-Raed",
+      "official_jczq_status": "unavailable",
+      "official_handicap": null,
+      "official_capture_time": null,
+      "mapping_status": "not_computed"
+    },
+    {
+      "match": "Belgium U17-Saudi Arabia U17",
+      "official_jczq_status": "unavailable",
+      "official_handicap": null,
+      "official_capture_time": null,
+      "mapping_status": "not_computed"
+    },
+    {
+      "match": "Republic of Ireland U17-Côte d'Ivoire U17",
+      "official_jczq_status": "unavailable",
+      "official_handicap": null,
+      "official_capture_time": null,
+      "mapping_status": "not_computed"
+    },
+    {
+      "match": "Mexico U17-Argentina U17",
+      "official_jczq_status": "unavailable",
+      "official_handicap": null,
+      "official_capture_time": null,
+      "mapping_status": "not_computed"
+    },
+    {
+      "match": "Chile U17-Morocco U17",
+      "official_jczq_status": "unavailable",
+      "official_handicap": null,
+      "official_capture_time": null,
+      "mapping_status": "not_computed"
+    },
+    {
+      "match": "Spain U17-Uzbekistan U17",
+      "official_jczq_status": "unavailable",
+      "official_handicap": null,
+      "official_capture_time": null,
+      "mapping_status": "not_computed"
+    }
+  ],
+  "third_party_context": [
+    {
+      "match": "Lecce-Atalanta",
+      "market": "European 1X2 only",
+      "current": {
+        "home": 4,
+        "draw": 3.8,
+        "away": 1.83
+      },
+      "opening": {
+        "home": 3.89,
+        "draw": 4.04,
+        "away": 1.96
+      },
+      "source": "https://www.singlebet.net/odds/lecce-vs-atalanta-2026-11-30-3860165/",
+      "timestamp": "exact quote timestamp not exposed",
+      "warning": "same page contains conflicting separate movement text; no reliable time-series inference."
+    },
+    {
+      "match": "Lillestrøm-HamKam",
+      "market": "European 1X2 only",
+      "current": {
+        "home": 1.68,
+        "draw": 4.57,
+        "away": 4.75
+      },
+      "source": "https://kickoffscore.com/match/lillestrom-vs-ham-kam/1494815",
+      "timestamp_utc": "2026-11-29T14:35:00Z",
+      "opening": null,
+      "warning": "stale at this refresh; not an official JZ quote."
+    },
+    {
+      "match": "Al-Wehda-Al-Najma",
+      "market": "European 1X2 only",
+      "current": {
+        "home": 1.92,
+        "draw": 3.42,
+        "away": 3.24
+      },
+      "source": "https://www.accurena.com/match/1604077-al-wehda-club-vs-al-najma",
+      "timestamp": "2026-11-29 19:31 WAT",
+      "warning": "third-party bookmaker/forecast context only."
+    },
+    {
+      "match": "Al-Adalah-Al-Raed",
+      "market": "no verified current bookmaker quote",
+      "external_model_only": {
+        "home": 37,
+        "draw": 27,
+        "away": 36
+      },
+      "source": "https://scoutingstats.ai/division-1/al-adalah-v-al-raed/19777987",
+      "warning": "These are an external model's probabilities, not odds."
+    },
+    {
+      "match": "All five U17 matches",
+      "market": "no reliable market quote retrieved"
+    }
+  ],
+  "official_source_check": {
+    "source": "https://www.sporttery.cn/",
+    "result": "Public official pages retrieved did not expose fixture-level handicap values and capture timestamps for these matches.",
+    "rules_reference": "https://m.lottery.gov.cn/zs/wfjs/"
+  }
+}
