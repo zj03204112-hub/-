@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.1",
+  "created_at_bjt": "2026-11-30T15:03:03+08:00",
+  "model_version": "SHADOW-POISSON-DC-R4.1",
+  "competition": "FIFA U-17 World Cup Qatar 2026 - Round of 32",
+  "rule": "90-minute result only; tournament knockout ties level after 90 minutes proceed directly to penalties, with no extra time.",
+  "predictions": [
+    {
+      "strategy_id": "S05",
+      "match": "Belgium U17 vs Saudi Arabia U17",
+      "kickoff_utc": "2026-11-30T13:30:00Z",
+      "kickoff_bjt": "2026-11-30T21:30:00+08:00",
+      "lambda_home": 1.8,
+      "lambda_away": 1.3,
+      "dc_rho": -0.02,
+      "scores": [
+        {
+          "score": "1-1",
+          "probability_pct": 10.8
+        },
+        {
+          "score": "2-1",
+          "probability_pct": 9.5
+        }
+      ],
+      "hda_pct": {
+        "home": 49,
+        "draw": 23.5,
+        "away": 27.5
+      },
+      "half_full_time": "主/主",
+      "my_confidence_pct": 32,
+      "data_completeness_pct": 65,
+      "p_total_goals_ge4_pct": 37.5,
+      "official_jczq": {
+        "status": "unavailable",
+        "handicap": null,
+        "mapping": "not_computed"
+      },
+      "team_form": "Belgium group stage 2W-0D-1L, 10:4 goals; Saudi Arabia 2W-0D-1L, 5:4 goals.",
+      "risk": "Saudi beat France and Haiti; Belgium has higher scoring volume. Youth knockout variance and missing XI/injury data."
+    },
+    {
+      "strategy_id": "S06",
+      "match": "Republic of Ireland U17 vs Côte d'Ivoire U17",
+      "kickoff_utc": "2026-11-30T14:30:00Z",
+      "kickoff_bjt": "2026-11-30T22:30:00+08:00",
+      "lambda_home": 1.65,
+      "lambda_away": 1.25,
+      "dc_rho": -0.02,
+      "scores": [
+        {
+          "score": "1-1",
+          "probability_pct": 11.6
+        },
+        {
+          "score": "2-1",
+          "probability_pct": 9.4
+        }
+      ],
+      "hda_pct": {
+        "home": 46.5,
+        "draw": 24.7,
+        "away": 28.8
+      },
+      "half_full_time": "主/主",
+      "my_confidence_pct": 28,
+      "data_completeness_pct": 60,
+      "p_total_goals_ge4_pct": 33,
+      "official_jczq": {
+        "status": "unavailable",
+        "handicap": null,
+        "mapping": "not_computed"
+      },
+      "team_form": "Ireland group stage 2W-0D-1L, 6:3 goals; Côte d'Ivoire 2W-0D-1L, 6:4 goals.",
+      "risk": "External AllFootball model is more bullish on Ireland (62/22/16); our group-score model is more cautious. No official XI, injuries or match xG."
+    },
+    {
+      "strategy_id": "S07",
+      "match": "Mexico U17 vs Argentina U17",
+      "kickoff_utc": "2026-11-30T15:00:00Z",
+      "kickoff_bjt": "2026-11-30T23:00:00+08:00",
+      "lambda_home": 1.55,
+      "lambda_away": 1.15,
+      "dc_rho": -0.02,
+      "scores": [
+        {
+          "score": "1-1",
+          "probability_pct": 12.2
+        },
+        {
+          "score": "1-0",
+          "probability_pct": 10.2
+        }
+      ],
+      "hda_pct": {
+        "home": 46.3,
+        "draw": 25.7,
+        "away": 28
+      },
+      "half_full_time": "主/主",
+      "my_confidence_pct": 33,
+      "data_completeness_pct": 72,
+      "p_total_goals_ge4_pct": 28.6,
+      "official_jczq": {
+        "status": "unavailable",
+        "handicap": null,
+        "mapping": "not_computed"
+      },
+      "team_form": "Mexico group stage unbeaten 2W-1D, 5:0 goals; Argentina 1W-1D-1L, 5:6 goals.",
+      "risk": "External model gives Argentina a much stronger chance; our model favors Mexico due to the 5:0 group-stage defense. Large model disagreement; do not overstate confidence."
+    },
+    {
+      "strategy_id": "S08",
+      "match": "Chile U17 vs Morocco U17",
+      "kickoff_utc": "2026-11-30T15:30:00Z",
+      "kickoff_bjt": "2026-11-30T23:30:00+08:00",
+      "lambda_home": 1.5,
+      "lambda_away": 1.55,
+      "dc_rho": -0.02,
+      "scores": [
+        {
+          "score": "1-1",
+          "probability_pct": 11.2
+        },
+        {
+          "score": "1-2",
+          "probability_pct": 8.5
+        }
+      ],
+      "hda_pct": {
+        "home": 36.7,
+        "draw": 24.5,
+        "away": 38.8
+      },
+      "half_full_time": "客/客",
+      "my_confidence_pct": 25,
+      "data_completeness_pct": 65,
+      "p_total_goals_ge4_pct": 36.4,
+      "official_jczq": {
+        "status": "unavailable",
+        "handicap": null,
+        "mapping": "not_computed"
+      },
+      "team_form": "Chile group stage 2W-0D-1L, 6:4 goals; Morocco 1W-1D-1L, 8:4 goals.",
+      "risk": "External model leans slightly to Chile while our model gives Morocco a narrow edge; 4+ total-goal tail remains material."
+    },
+    {
+      "strategy_id": "S09",
+      "match": "Spain U17 vs Uzbekistan U17",
+      "kickoff_utc": "2026-11-30T15:30:00Z",
+      "kickoff_bjt": "2026-11-30T23:30:00+08:00",
+      "lambda_home": 3,
+      "lambda_away": 1.1,
+      "dc_rho": -0.02,
+      "scores": [
+        {
+          "score": "3-1",
+          "probability_pct": 8.2
+        },
+        {
+          "score": "2-1",
+          "probability_pct": 8.2
+        }
+      ],
+      "hda_pct": {
+        "home": 75.5,
+        "draw": 13.9,
+        "away": 10.6
+      },
+      "half_full_time": "主/主",
+      "my_confidence_pct": 57,
+      "data_completeness_pct": 75,
+      "p_total_goals_ge4_pct": 58.6,
+      "official_jczq": {
+        "status": "unavailable",
+        "handicap": null,
+        "mapping": "not_computed"
+      },
+      "team_form": "Spain group stage 3 wins, 22:0 goals; Uzbekistan 1W-0D-2L, 8:7 goals.",
+      "risk": "Large quality gap, but Uzbekistan can score; model keeps a 58.6% chance of 4+ total goals."
+    }
+  ],
+  "missing_for_all": "No official starting XI, verified injury list, match-level xG, confirmed referee or precise venue-hour weather feed was found for these U17 fixtures.",
+  "confidence_definition": "my_confidence_pct = rounded max(H/D/A probability) multiplied by data_completeness_pct."
+}
