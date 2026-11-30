@@ -1,0 +1,230 @@
+{
+  "schema_version": "daily-football-run-summary-v3",
+  "run_date_bjt": "2026-11-30",
+  "captured_at_bjt": "2026-11-30T10:11:47+08:00",
+  "review": {
+    "date_bjt": "2026-11-29",
+    "tracked": 39,
+    "finished": 39,
+    "predicted": 18,
+    "no_snapshot": 21,
+    "hda_hits": 10,
+    "hda_accuracy_pct": 55.56,
+    "score1_hits": 2,
+    "score2_hits": 0,
+    "htft_hits": 4,
+    "official_jczq_verified": 0,
+    "R4": {
+      "matches": 7,
+      "hda_hits": 5,
+      "hda_accuracy_pct": 71.43,
+      "score1_hits": 1,
+      "score2_hits": 0,
+      "htft_hits": 0,
+      "actual_draws": 2,
+      "predicted_draw_top": 0,
+      "actual_total_goals_4plus": 5,
+      "candidate_scorelines_total_4plus": 0,
+      "brier_score": 0.47471,
+      "log_loss": 0.83651
+    },
+    "R4_1": {
+      "matches": 11,
+      "hda_hits": 5,
+      "hda_accuracy_pct": 45.45,
+      "score1_hits": 1,
+      "score2_hits": 0,
+      "htft_hits": 4,
+      "actual_draws": 3,
+      "predicted_draw_top": 0,
+      "actual_total_goals_4plus": 4,
+      "candidate_scorelines_total_4plus": 0,
+      "brier_score": 0.63995,
+      "log_loss": 1.05836
+    },
+    "pooled": {
+      "matches": 18,
+      "hda_hits": 10,
+      "hda_accuracy_pct": 55.56,
+      "score1_hits": 2,
+      "score2_hits": 0,
+      "htft_hits": 4,
+      "actual_draws": 5,
+      "predicted_draw_top": 0,
+      "actual_total_goals_4plus": 9,
+      "candidate_scorelines_total_4plus": 0,
+      "brier_score": 0.57569,
+      "log_loss": 0.97208
+    }
+  },
+  "schedule": {
+    "current_day_total": 18,
+    "current_day_finished": 15,
+    "current_day_upcoming": 3,
+    "next_day_total": 13,
+    "next_day_upcoming": 13,
+    "total": 31,
+    "all_utc_recomputed_from_bjt": true
+  },
+  "xg": {
+    "W48": {
+      "tracked": 137,
+      "with_xg": 108,
+      "missing": 29,
+      "coverage_pct": 78.83,
+      "provider_records": 112,
+      "team_rows": 282,
+      "aggregate_rows": 282,
+      "aggregate_reconciliation": {
+        "aggregate_rows": 282,
+        "source_record_xg_sum": 221.97,
+        "aggregate_xg_sum": 221.97,
+        "recomputable": true,
+        "match_record_xg_sum": 221.97,
+        "aggregate_xg_total_sum": 221.97,
+        "aggregate_xga_total_sum": 221.97,
+        "aggregate_xgd_total_sum": 0,
+        "recomputable_from_match_records": true,
+        "reconciliation_rule": "sum of team xG equals sum of match home_xG + away_xG; sum of team xGA equals the same value; sum of team xGD equals zero. xG and xGA totals are validated separately, never added together.",
+        "aggregate_xga_sum": 221.97,
+        "aggregate_xgd_sum": 0
+      }
+    },
+    "W49": {
+      "tracked": 15,
+      "with_xg": 8,
+      "missing": 7,
+      "coverage_pct": 53.33,
+      "provider_records": 8,
+      "team_rows": 30,
+      "aggregate_rows": 30,
+      "aggregate_reconciliation": {
+        "aggregate_rows": 30,
+        "source_record_xg_sum": 25.43,
+        "aggregate_xg_sum": 25.43,
+        "recomputable": true,
+        "match_record_xg_sum": 25.43,
+        "aggregate_xg_total_sum": 25.43,
+        "aggregate_xga_total_sum": 25.43,
+        "aggregate_xgd_total_sum": 0,
+        "recomputable_from_match_records": true,
+        "reconciliation_rule": "sum of team xG equals sum of match home_xG + away_xG; sum of team xGA equals the same value; sum of team xGD equals zero. xG and xGA totals are validated separately, never added together.",
+        "aggregate_xga_sum": 25.43,
+        "aggregate_xgd_sum": 0
+      }
+    }
+  },
+  "quality": {
+    "legacy_utc_plus_8h_late_rows": 37,
+    "legacy_utc_already_correct_rows": 2,
+    "utc_corrected_rows": 39,
+    "sqlite_connected": false,
+    "internal_ids_resolved": 0,
+    "official_jczq_verified": 0,
+    "history_overwrite": 0,
+    "postmatch_leakage": 0,
+    "v5_1_modified": false,
+    "frozen_validation_sample_modified": false,
+    "aggregate_reconciliation_corrected": true
+  },
+  "sources": [
+    {
+      "name": "Leisu",
+      "url": "https://live.leisu.com/wanchang-20261129",
+      "used_for": "11月29日英超赛果",
+      "refs": [
+        "turn334518view1"
+      ]
+    },
+    {
+      "name": "J.League official",
+      "url": "https://www.jleague.jp/en/j1/match/search-list/?enddate=2026-11-30&period=month&startdate=2026-11-01",
+      "used_for": "J1五场比分及开球分钟",
+      "refs": [
+        "turn648374search9"
+      ]
+    },
+    {
+      "name": "K League official",
+      "url": "https://www.kleague.com/",
+      "used_for": "K League 1两场最终比分",
+      "refs": [
+        "turn648374search3"
+      ]
+    },
+    {
+      "name": "Sportybell",
+      "url": "https://sportybell.com/football/2026-11-29/",
+      "used_for": "11月29日大部分比赛比分及半场",
+      "refs": [
+        "turn701630view0"
+      ]
+    },
+    {
+      "name": "Sportybell",
+      "url": "https://sportybell.com/football/2026-11-28/",
+      "used_for": "北京时间11月29日凌晨比赛比分及半场",
+      "refs": [
+        "turn332725view0"
+      ]
+    },
+    {
+      "name": "xGoalsPro",
+      "url": "https://xgoalspro.com/football/xg-daily/",
+      "used_for": "W48/W49赛后xG供应商模型估算",
+      "refs": [
+        "turn996208view0",
+        "turn849730view0",
+        "turn849730view1",
+        "turn849730view3",
+        "turn849730view5",
+        "turn849730view7",
+        "turn452649view0",
+        "turn452649view1"
+      ]
+    },
+    {
+      "name": "Viasport",
+      "url": "https://www.viasport.no/fotball/",
+      "used_for": "沙特甲11月30日和12月1日赛程",
+      "refs": [
+        "turn395416view0",
+        "turn836946view1",
+        "turn836946view2",
+        "turn836946view3",
+        "turn931350view0"
+      ]
+    },
+    {
+      "name": "Lega Serie A",
+      "url": "https://en.legaseriea.it/serie-a/fixtures-results",
+      "used_for": "意甲赛程交叉核验",
+      "refs": [
+        "turn871424view0"
+      ]
+    },
+    {
+      "name": "LALIGA",
+      "url": "https://www.laliga.com/en-NL/match/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-getafe-cf-14",
+      "used_for": "Espanyol-Getafe赛程",
+      "refs": [
+        "turn871424view1"
+      ]
+    },
+    {
+      "name": "AFC",
+      "url": "https://www.the-afc.com/en/club/afc_champions_league_elite/fixtures__standings.html",
+      "used_for": "12月1日亚冠精英赛程",
+      "refs": [
+        "turn871424view2",
+        "turn892344search3"
+      ]
+    }
+  ],
+  "archive": {
+    "branch": "automation/daily-football-2026-11-30-1000-run29",
+    "base_commit": "98cbbb51f36faa51b6407ae2ef704357f121eba6",
+    "files_to_add": 4,
+    "readback_pending": true
+  }
+}
