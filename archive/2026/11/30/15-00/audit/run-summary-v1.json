@@ -1,0 +1,45 @@
+{
+  "run_date_bjt": "2026-11-30",
+  "run_time_bjt": "2026-11-30T15:03:03+08:00",
+  "task": "15:00 schedule refresh and 6-12h shadow predictions",
+  "schedule": {
+    "tracked_fixture_records": 41,
+    "bjt_2026_11_30": 13,
+    "bjt_2026_12_01": 28,
+    "confirmed_prediction_window_matches": 9,
+    "postponement_or_schedule_conflicts": 8
+  },
+  "predictions": {
+    "total": 9,
+    "domestic_leagues": 4,
+    "national_team_u17": 5,
+    "official_jczq_verified": 0,
+    "official_lineups_confirmed": 0
+  },
+  "key_findings": [
+    "Only 9 confirmed fixtures fall within the strict 6-12h window.",
+    "Three matches are within the window from domestic leagues: Lecce-Atalanta, Lillestrøm-HamKam, Al-Wehda-Al-Najma; Al-Adalah-Al-Raed is also in the window.",
+    "Five FIFA U17 Round-of-32 fixtures fall within the window; three earlier U17 fixtures are under six hours and were not predicted.",
+    "Eight Saudi King's Cup/First Division schedule entries have status or home-away conflicts; no predictions made for unresolved fixtures.",
+    "Prior 10:00 file had CET conversion one hour early; this run records corrected UTC/BJT values without overwriting the old file."
+  ],
+  "missing": {
+    "official_jczq_handicap": "0/9 verified; all mappings unavailable",
+    "opening_to_current_official_jczq_time_series": "not retrieved",
+    "official_starting_lineups": "0/9 confirmed at 15:03 BJT",
+    "injuries": "partially available for Lecce/Atalanta and Lillestrøm/HamKam; youth and some Saudi fixtures missing",
+    "referee": "partial; missing for Al-Wehda, Al-Adalah and all U17 fixtures",
+    "weather": "partial; no reliable exact match-hour weather for U17 and Al-Adalah",
+    "prematch_match_level_xg": "supplier estimates for four senior matches; no traceable U17 xG",
+    "professional_commentator_analysis": "no verified expert commentary retrieved for these specific fixtures",
+    "sqlite": "not connected; no database write"
+  },
+  "protections": {
+    "v5_1_modified": false,
+    "frozen_validation_sample_modified": false,
+    "historical_predictions_overwritten": false,
+    "historical_weekly_xg_overwritten": false,
+    "postmatch_xg_leakage": 0
+  },
+  "github_readback_pending": true
+}
