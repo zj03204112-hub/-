@@ -1,0 +1,2141 @@
+{
+  "schema_version": "completed-fixtures-v1",
+  "match_date_bjt": "2026-11-29",
+  "captured_at_bjt": "2026-11-30T10:11:47+08:00",
+  "iso_week": "2026-W48",
+  "tracked_matches": 39,
+  "confirmed_finished": 39,
+  "unconfirmed": 0,
+  "fixtures": [
+    {
+      "competition": "Premier League",
+      "competition_type": "domestic_league",
+      "home": "Ipswich Town",
+      "away": "Aston Villa",
+      "kickoff_bjt": "2026-11-29T01:30:00+08:00",
+      "kickoff_utc": "2026-11-28T17:30:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/28",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST (UTC-5) to UTC to BJT",
+      "missing_fields": [],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "actual_score": "2-2",
+      "actual_result": "draw",
+      "result_source_ref": "turn935860view14",
+      "result_source_url": "https://xgoalspro.com/football/xg-daily/",
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T09:30:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_half_time_score": "1-2",
+      "actual_hda": "draw",
+      "result_verified": true,
+      "primary_result_source": "Leisu + Sportybell",
+      "result_source_urls": [
+        "https://live.leisu.com/wanchang-20261129",
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn334518view1",
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Bundesliga",
+      "competition_type": "domestic_league",
+      "home": "Stuttgart",
+      "away": "Eintracht Frankfurt",
+      "kickoff_bjt": "2026-11-29T01:30:00+08:00",
+      "kickoff_utc": "2026-11-28T17:30:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/28",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST (UTC-5) to UTC to BJT",
+      "missing_fields": [],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "actual_score": "2-2",
+      "actual_result": "draw",
+      "result_source_ref": "turn522863view9",
+      "result_source_url": "https://xgoalspro.com/football/xg-daily/",
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T09:30:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_half_time_score": "1-1",
+      "actual_hda": "draw",
+      "result_verified": true,
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-28/"
+      ],
+      "result_source_refs": [
+        "turn332725view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Serie A",
+      "competition_type": "domestic_league",
+      "home": "Torino",
+      "away": "Lazio",
+      "kickoff_bjt": "2026-11-29T01:00:00+08:00",
+      "kickoff_utc": "2026-11-28T17:00:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/28",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST (UTC-5) to UTC to BJT",
+      "missing_fields": [],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "actual_score": "1-2",
+      "actual_result": "away",
+      "result_source_ref": "turn134126view6",
+      "result_source_url": "https://xgoalspro.com/football/xg-daily/",
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T09:00:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_half_time_score": "0-2",
+      "actual_hda": "away",
+      "result_verified": true,
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-28/"
+      ],
+      "result_source_refs": [
+        "turn332725view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Serie A",
+      "competition_type": "domestic_league",
+      "home": "Inter Milan",
+      "away": "Genoa",
+      "kickoff_bjt": "2026-11-29T03:45:00+08:00",
+      "kickoff_utc": "2026-11-28T19:45:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/28",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST (UTC-5) to UTC to BJT",
+      "missing_fields": [],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "actual_score": "4-0",
+      "actual_result": "home",
+      "result_source_ref": "turn174934view1",
+      "result_source_url": "https://xgoalspro.com/football/xg-daily/",
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T11:45:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_half_time_score": "3-0",
+      "actual_hda": "home",
+      "result_verified": true,
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-28/"
+      ],
+      "result_source_refs": [
+        "turn332725view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "La Liga",
+      "competition_type": "domestic_league",
+      "home": "Elche",
+      "away": "Atletico Madrid",
+      "kickoff_bjt": "2026-11-29T01:30:00+08:00",
+      "kickoff_utc": "2026-11-28T17:30:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/28",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST (UTC-5) to UTC to BJT",
+      "missing_fields": [],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "actual_score": "2-3",
+      "actual_result": "away",
+      "result_source_ref": "turn134126view8",
+      "result_source_url": "https://xgoalspro.com/football/xg-daily/",
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T09:30:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_half_time_score": "1-3",
+      "actual_hda": "away",
+      "result_verified": true,
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-28/"
+      ],
+      "result_source_refs": [
+        "turn332725view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "La Liga",
+      "competition_type": "domestic_league",
+      "home": "Real Madrid",
+      "away": "Alaves",
+      "kickoff_bjt": "2026-11-29T04:00:00+08:00",
+      "kickoff_utc": "2026-11-28T20:00:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/28",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST (UTC-5) to UTC to BJT",
+      "missing_fields": [],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "actual_score": "1-2",
+      "actual_result": "away",
+      "result_source_ref": "turn174934view1",
+      "result_source_url": "https://xgoalspro.com/football/xg-daily/",
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T12:00:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_half_time_score": "0-1",
+      "actual_hda": "away",
+      "result_verified": true,
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-28/"
+      ],
+      "result_source_refs": [
+        "turn332725view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Ligue 1",
+      "competition_type": "domestic_league",
+      "home": "Angers",
+      "away": "Lens",
+      "kickoff_bjt": "2026-11-29T00:15:00+08:00",
+      "kickoff_utc": "2026-11-28T16:15:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/28",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST (UTC-5) to UTC to BJT",
+      "missing_fields": [],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "actual_score": "2-5",
+      "actual_result": "away",
+      "result_source_ref": "turn174934view1",
+      "result_source_url": "https://xgoalspro.com/football/xg-daily/",
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T08:15:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_half_time_score": "1-1",
+      "actual_hda": "away",
+      "result_verified": true,
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-28/"
+      ],
+      "result_source_refs": [
+        "turn332725view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Ligue 1",
+      "competition_type": "domestic_league",
+      "home": "Le Havre",
+      "away": "Strasbourg",
+      "kickoff_bjt": "2026-11-29T03:45:00+08:00",
+      "kickoff_utc": "2026-11-28T19:45:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/28",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST (UTC-5) to UTC to BJT",
+      "missing_fields": [],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "actual_score": "1-3",
+      "actual_result": "away",
+      "result_source_ref": "turn174934view1",
+      "result_source_url": "https://xgoalspro.com/football/xg-daily/",
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T11:45:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_half_time_score": "0-1",
+      "actual_hda": "away",
+      "result_verified": true,
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-28/"
+      ],
+      "result_source_refs": [
+        "turn332725view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Ligue 1",
+      "competition_type": "domestic_league",
+      "home": "Le Mans",
+      "away": "Lille",
+      "kickoff_bjt": "2026-11-29T03:45:00+08:00",
+      "kickoff_utc": "2026-11-28T19:45:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/28",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST (UTC-5) to UTC to BJT",
+      "missing_fields": [],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "actual_score": "2-1",
+      "actual_result": "home",
+      "result_source_ref": "turn174934view1",
+      "result_source_url": "https://xgoalspro.com/football/xg-daily/",
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T11:45:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_half_time_score": "1-0",
+      "actual_hda": "home",
+      "result_verified": true,
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-28/"
+      ],
+      "result_source_refs": [
+        "turn332725view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Ligue 1",
+      "competition_type": "domestic_league",
+      "home": "Nice",
+      "away": "Troyes",
+      "kickoff_bjt": "2026-11-29T03:45:00+08:00",
+      "kickoff_utc": "2026-11-28T19:45:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/28",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST (UTC-5) to UTC to BJT",
+      "missing_fields": [],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "actual_score": "4-1",
+      "actual_result": "home",
+      "result_source_ref": "turn174934view1",
+      "result_source_url": "https://xgoalspro.com/football/xg-daily/",
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T11:45:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_half_time_score": "2-1",
+      "actual_hda": "home",
+      "result_verified": true,
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-28/"
+      ],
+      "result_source_refs": [
+        "turn332725view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Ligue 1",
+      "competition_type": "domestic_league",
+      "home": "Paris Saint-Germain",
+      "away": "Lorient",
+      "kickoff_bjt": "2026-11-29T03:45:00+08:00",
+      "kickoff_utc": "2026-11-28T19:45:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/28",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST (UTC-5) to UTC to BJT",
+      "missing_fields": [],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "actual_score": "2-0",
+      "actual_result": "home",
+      "result_source_ref": "turn174934view1",
+      "result_source_url": "https://xgoalspro.com/football/xg-daily/",
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T11:45:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_half_time_score": "1-0",
+      "actual_hda": "home",
+      "result_verified": true,
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-28/"
+      ],
+      "result_source_refs": [
+        "turn332725view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Saudi Pro League",
+      "competition_type": "domestic_league",
+      "home": "Al-Ahli",
+      "away": "Al-Taawoun",
+      "kickoff_bjt": "2026-11-29T01:30:00+08:00",
+      "kickoff_utc": "2026-11-28T17:30:00Z",
+      "status": "confirmed_finished",
+      "source_name": "Sport News Africa",
+      "source_url": "https://sportnewsafrica.com/en/news/saudi-pro-league-fixtures-weekend-schedule-and-kick-off-times-27-28-november-2026/",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "GMT plus 8 hours",
+      "missing_fields": [],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "actual_score": "3-1",
+      "actual_result": "home",
+      "result_source_ref": "turn174934view1",
+      "result_source_url": "https://xgoalspro.com/football/xg-daily/",
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T09:30:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_half_time_score": "1-1",
+      "actual_hda": "home",
+      "result_verified": true,
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-28/"
+      ],
+      "result_source_refs": [
+        "turn332725view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Scottish Premiership",
+      "competition_type": "other_competition",
+      "home": "Motherwell",
+      "away": "Hibernian",
+      "kickoff_bjt": "2026-11-29T01:45:00+08:00",
+      "kickoff_utc": "2026-11-28T17:45:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/29",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST UTC-5 converted to BJT",
+      "missing_fields": [],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "actual_score": "3-0",
+      "actual_result": "home",
+      "result_source_ref": "turn174934view1",
+      "result_source_url": "https://xgoalspro.com/football/xg-daily/",
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T09:45:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_half_time_score": "2-0",
+      "actual_hda": "home",
+      "result_verified": true,
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-28/"
+      ],
+      "result_source_refs": [
+        "turn332725view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Scottish Premiership",
+      "competition_type": "other_competition",
+      "home": "Hearts",
+      "away": "Celtic",
+      "kickoff_bjt": "2026-11-29T23:00:00+08:00",
+      "kickoff_utc": "2026-11-29T15:00:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/29",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST UTC-5 converted to BJT",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-29T07:00:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "3-1",
+      "actual_half_time_score": "0-0",
+      "actual_hda": "home",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Primeira Liga",
+      "competition_type": "domestic_league",
+      "home": "Academico de Viseu",
+      "away": "Alverca",
+      "kickoff_bjt": "2026-11-29T02:00:00+08:00",
+      "kickoff_utc": "2026-11-28T18:00:00Z",
+      "status": "confirmed_finished",
+      "source_name": "Football Web Pages / RTP fixtures",
+      "source_url": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/november",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "Portugal GMT plus 8 hours",
+      "missing_fields": [],
+      "source_ref": "turn995953search1",
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "actual_score": "1-2",
+      "actual_result": "away",
+      "result_source_ref": "turn174934view1",
+      "result_source_url": "https://xgoalspro.com/football/xg-daily/",
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T10:00:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_half_time_score": "0-1",
+      "actual_hda": "away",
+      "result_verified": true,
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-28/"
+      ],
+      "result_source_refs": [
+        "turn332725view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Primeira Liga",
+      "competition_type": "domestic_league",
+      "home": "Vitoria Guimaraes",
+      "away": "Estrela Amadora",
+      "kickoff_bjt": "2026-11-29T04:30:00+08:00",
+      "kickoff_utc": "2026-11-28T20:30:00Z",
+      "status": "confirmed_finished",
+      "source_name": "Football Web Pages / RTP fixtures",
+      "source_url": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/november",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "Portugal GMT plus 8 hours",
+      "missing_fields": [],
+      "source_ref": "turn995953search1",
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "actual_score": "1-1",
+      "actual_result": "draw",
+      "result_source_ref": "turn945732search14",
+      "result_source_url": "https://xgoalspro.com/football/xg-daily/",
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T12:30:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_half_time_score": "1-1",
+      "actual_hda": "draw",
+      "result_verified": true,
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-28/"
+      ],
+      "result_source_refs": [
+        "turn332725view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Eliteserien",
+      "competition_type": "domestic_league",
+      "home": "Rosenborg",
+      "away": "Molde",
+      "kickoff_bjt": "2026-11-29T01:00:00+08:00",
+      "kickoff_utc": "2026-11-28T17:00:00Z",
+      "status": "confirmed_finished",
+      "source_name": "Eliteserien official fixture list",
+      "source_url": "https://www.eliteserien.no/terminliste",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "CET UTC+1 converted to BJT",
+      "missing_fields": [],
+      "source_ref": "turn555624search3",
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "actual_score": "2-1",
+      "actual_result": "home",
+      "result_source_ref": "turn208172view8",
+      "result_source_url": "https://xgoalspro.com/football/xg-daily/",
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T09:00:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_half_time_score": "1-1",
+      "actual_hda": "home",
+      "result_verified": true,
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-28/"
+      ],
+      "result_source_refs": [
+        "turn332725view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Eliteserien",
+      "competition_type": "domestic_league",
+      "home": "Fredrikstad",
+      "away": "Aalesund",
+      "kickoff_bjt": "2026-11-29T21:30:00+08:00",
+      "kickoff_utc": "2026-11-29T13:30:00Z",
+      "status": "confirmed_finished",
+      "source_name": "Eliteserien official fixture list",
+      "source_url": "https://www.eliteserien.no/terminliste",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "CET UTC+1 converted to BJT",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "source_ref": "turn555624search3",
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-29T05:30:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "4-3",
+      "actual_half_time_score": "1-1",
+      "actual_hda": "home",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Premier League",
+      "competition_type": "domestic_league",
+      "home": "Everton",
+      "away": "Liverpool",
+      "kickoff_bjt": "2026-11-29T20:00:00+08:00",
+      "kickoff_utc": "2026-11-29T12:00:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/29",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST UTC-5 converted to BJT",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-29T04:00:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "1-1",
+      "actual_half_time_score": "1-1",
+      "actual_hda": "draw",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "Leisu + Sportybell",
+      "result_source_urls": [
+        "https://live.leisu.com/wanchang-20261129",
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn334518view1",
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Premier League",
+      "competition_type": "domestic_league",
+      "home": "Brighton",
+      "away": "Newcastle United",
+      "kickoff_bjt": "2026-11-29T22:05:00+08:00",
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/29",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST UTC-5 converted to BJT",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-29T06:05:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "0-1",
+      "actual_half_time_score": "0-1",
+      "actual_hda": "away",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "Leisu + Sportybell",
+      "result_source_urls": [
+        "https://live.leisu.com/wanchang-20261129",
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn334518view1",
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Premier League",
+      "competition_type": "domestic_league",
+      "home": "Crystal Palace",
+      "away": "Hull City",
+      "kickoff_bjt": "2026-11-29T22:05:00+08:00",
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/29",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST UTC-5 converted to BJT",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-29T06:05:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "2-3",
+      "actual_half_time_score": "0-1",
+      "actual_hda": "away",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "Leisu + Sportybell",
+      "result_source_urls": [
+        "https://live.leisu.com/wanchang-20261129",
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn334518view1",
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Premier League",
+      "competition_type": "domestic_league",
+      "home": "Fulham",
+      "away": "Bournemouth",
+      "kickoff_bjt": "2026-11-29T22:05:00+08:00",
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/29",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST UTC-5 converted to BJT",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-29T06:05:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "1-2",
+      "actual_half_time_score": "1-1",
+      "actual_hda": "away",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "Leisu + Sportybell",
+      "result_source_urls": [
+        "https://live.leisu.com/wanchang-20261129",
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn334518view1",
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Premier League",
+      "competition_type": "domestic_league",
+      "home": "Sunderland",
+      "away": "Tottenham",
+      "kickoff_bjt": "2026-11-29T22:05:00+08:00",
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/29",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST UTC-5 converted to BJT",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-29T06:05:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "0-2",
+      "actual_half_time_score": "0-1",
+      "actual_hda": "away",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "Leisu + Sportybell",
+      "result_source_urls": [
+        "https://live.leisu.com/wanchang-20261129",
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn334518view1",
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Bundesliga",
+      "competition_type": "domestic_league",
+      "home": "Freiburg",
+      "away": "RB Leipzig",
+      "kickoff_bjt": "2026-11-29T22:30:00+08:00",
+      "kickoff_utc": "2026-11-29T14:30:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/29",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST UTC-5 converted to BJT",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-29T06:30:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "2-2",
+      "actual_half_time_score": "2-0",
+      "actual_hda": "draw",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Serie A",
+      "competition_type": "domestic_league",
+      "home": "Udinese",
+      "away": "Fiorentina",
+      "kickoff_bjt": "2026-11-29T19:30:00+08:00",
+      "kickoff_utc": "2026-11-29T11:30:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/29",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST UTC-5 converted to BJT",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-29T03:30:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "1-0",
+      "actual_half_time_score": "1-0",
+      "actual_hda": "home",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Serie A",
+      "competition_type": "domestic_league",
+      "home": "Sassuolo",
+      "away": "Napoli",
+      "kickoff_bjt": "2026-11-29T22:00:00+08:00",
+      "kickoff_utc": "2026-11-29T14:00:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/29",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST UTC-5 converted to BJT",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-29T06:00:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "0-0",
+      "actual_half_time_score": "0-0",
+      "actual_hda": "draw",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "La Liga",
+      "competition_type": "domestic_league",
+      "home": "Valencia",
+      "away": "Osasuna",
+      "kickoff_bjt": "2026-11-29T21:00:00+08:00",
+      "kickoff_utc": "2026-11-29T13:00:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/29",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST UTC-5 converted to BJT",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-29T05:00:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "1-1",
+      "actual_half_time_score": "0-0",
+      "actual_hda": "draw",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "La Liga",
+      "competition_type": "domestic_league",
+      "home": "Deportivo La Coruna",
+      "away": "Barcelona",
+      "kickoff_bjt": "2026-11-29T23:15:00+08:00",
+      "kickoff_utc": "2026-11-29T15:15:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/29",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST UTC-5 converted to BJT",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-29T07:15:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "1-5",
+      "actual_half_time_score": "1-2",
+      "actual_hda": "away",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Ligue 1",
+      "competition_type": "domestic_league",
+      "home": "Auxerre",
+      "away": "Marseille",
+      "kickoff_bjt": "2026-11-29T22:00:00+08:00",
+      "kickoff_utc": "2026-11-29T14:00:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/29",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST UTC-5 converted to BJT",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-29T06:00:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "0-2",
+      "actual_half_time_score": "0-2",
+      "actual_hda": "away",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "J1 League",
+      "competition_type": "domestic_league",
+      "home": "Mito Hollyhock",
+      "away": "V-Varen Nagasaki",
+      "kickoff_bjt": "2026-11-29T13:03:00+08:00",
+      "kickoff_utc": "2026-11-29T05:03:00Z",
+      "status": "confirmed_finished",
+      "source_name": "J.League official",
+      "source_url": "https://www.jleague.jp/en/j1/match/",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "JST minus 1 hour",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T21:00:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8.05,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "1-0",
+      "actual_half_time_score": "0-0",
+      "actual_hda": "home",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "J.League official",
+      "result_source_urls": [
+        "https://www.jleague.jp/en/j1/match/search-list/?enddate=2026-11-30&period=month&startdate=2026-11-01",
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn648374search9",
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "J1 League",
+      "competition_type": "domestic_league",
+      "home": "Yokohama F. Marinos",
+      "away": "FC Tokyo",
+      "kickoff_bjt": "2026-11-29T13:04:00+08:00",
+      "kickoff_utc": "2026-11-29T05:04:00Z",
+      "status": "confirmed_finished",
+      "source_name": "J.League official",
+      "source_url": "https://www.jleague.jp/en/j1/match/",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "JST minus 1 hour",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T21:00:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8.066666666666666,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "1-1",
+      "actual_half_time_score": "1-1",
+      "actual_hda": "draw",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "J.League official",
+      "result_source_urls": [
+        "https://www.jleague.jp/en/j1/match/search-list/?enddate=2026-11-30&period=month&startdate=2026-11-01",
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn648374search9",
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "J1 League",
+      "competition_type": "domestic_league",
+      "home": "Kawasaki Frontale",
+      "away": "Gamba Osaka",
+      "kickoff_bjt": "2026-11-29T14:03:00+08:00",
+      "kickoff_utc": "2026-11-29T06:03:00Z",
+      "status": "confirmed_finished",
+      "source_name": "J.League official",
+      "source_url": "https://www.jleague.jp/en/j1/match/",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "JST minus 1 hour",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T22:00:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8.05,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "1-2",
+      "actual_half_time_score": "1-0",
+      "actual_hda": "away",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "J.League official",
+      "result_source_urls": [
+        "https://www.jleague.jp/en/j1/match/search-list/?enddate=2026-11-30&period=month&startdate=2026-11-01",
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn648374search9",
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "J1 League",
+      "competition_type": "domestic_league",
+      "home": "Nagoya Grampus",
+      "away": "Avispa Fukuoka",
+      "kickoff_bjt": "2026-11-29T14:03:00+08:00",
+      "kickoff_utc": "2026-11-29T06:03:00Z",
+      "status": "confirmed_finished",
+      "source_name": "J.League official",
+      "source_url": "https://www.jleague.jp/en/j1/match/",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "JST minus 1 hour",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T22:00:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8.05,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "1-0",
+      "actual_half_time_score": "0-0",
+      "actual_hda": "home",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "J.League official",
+      "result_source_urls": [
+        "https://www.jleague.jp/en/j1/match/search-list/?enddate=2026-11-30&period=month&startdate=2026-11-01",
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn648374search9",
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "J1 League",
+      "competition_type": "domestic_league",
+      "home": "Machida Zelvia",
+      "away": "Tokyo Verdy",
+      "kickoff_bjt": "2026-11-29T15:03:00+08:00",
+      "kickoff_utc": "2026-11-29T07:03:00Z",
+      "status": "confirmed_finished",
+      "source_name": "J.League official",
+      "source_url": "https://www.jleague.jp/en/j1/match/",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "JST minus 1 hour",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T23:00:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8.05,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "4-1",
+      "actual_half_time_score": "2-0",
+      "actual_hda": "home",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "J.League official",
+      "result_source_urls": [
+        "https://www.jleague.jp/en/j1/match/search-list/?enddate=2026-11-30&period=month&startdate=2026-11-01",
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn648374search9",
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "K League 1",
+      "competition_type": "domestic_league",
+      "home": "Ulsan HD",
+      "away": "Jeonbuk Hyundai Motors",
+      "kickoff_bjt": "2026-11-29T13:00:00+08:00",
+      "kickoff_utc": "2026-11-29T05:00:00Z",
+      "status": "confirmed_finished",
+      "source_name": "GOTIFO fixture list",
+      "source_url": "https://gotifo.com/competitions/k-league-1-51",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "KST minus 1 hour",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T21:00:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "1-2",
+      "actual_half_time_score": "0-0",
+      "actual_hda": "away",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "K League official",
+      "result_source_urls": [
+        "https://www.kleague.com/",
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn648374search3",
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "K League 1",
+      "competition_type": "domestic_league",
+      "home": "Incheon United",
+      "away": "Gangwon FC",
+      "kickoff_bjt": "2026-11-29T15:30:00+08:00",
+      "kickoff_utc": "2026-11-29T07:30:00Z",
+      "status": "confirmed_finished",
+      "source_name": "GOTIFO fixture list",
+      "source_url": "https://gotifo.com/competitions/k-league-1-51",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "KST minus 1 hour",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-28T23:30:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "1-4",
+      "actual_half_time_score": "0-1",
+      "actual_hda": "away",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "K League official",
+      "result_source_urls": [
+        "https://www.kleague.com/",
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn648374search3",
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "EFL Championship",
+      "competition_type": "domestic_league",
+      "home": "Swansea City",
+      "away": "Cardiff City",
+      "kickoff_bjt": "2026-11-29T20:00:00+08:00",
+      "kickoff_utc": "2026-11-29T12:00:00Z",
+      "status": "confirmed_finished",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/fixtures/2026/Nov/29",
+      "source_captured_at_bjt": "2026-11-28T09:58:34+08:00",
+      "time_zone_conversion": "EST UTC-5 converted to BJT",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "match_date_bjt": "2026-11-29",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "legacy_kickoff_utc": "2026-11-29T04:00:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": -8,
+        "corrected": true,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "3-0",
+      "actual_half_time_score": "1-0",
+      "actual_hda": "home",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Saudi First Division",
+      "competition_type": "domestic_league_other",
+      "home": "Damac",
+      "away": "Al-Jeel",
+      "kickoff_utc": "2026-11-29T12:30:00Z",
+      "kickoff_bjt": "2026-11-29T20:30:00+08:00",
+      "source_ref": "turn172863search12",
+      "source_url": null,
+      "status": "confirmed_finished",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "match_date_bjt": "2026-11-29",
+      "legacy_kickoff_utc": "2026-11-29T12:30:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": 0,
+        "corrected": false,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "2-2",
+      "actual_half_time_score": "0-1",
+      "actual_hda": "draw",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    },
+    {
+      "competition": "Saudi First Division",
+      "competition_type": "domestic_league_other",
+      "home": "Al-Saqer",
+      "away": "Al-Orubah",
+      "kickoff_utc": "2026-11-29T14:50:00Z",
+      "kickoff_bjt": "2026-11-29T22:50:00+08:00",
+      "source_ref": "turn172863search12",
+      "source_url": null,
+      "status": "confirmed_finished",
+      "season": "2026/27",
+      "iso_week": "2026-W48",
+      "captured_at_bjt": "2026-11-29T09:58:09+08:00",
+      "missing_fields": [
+        "official_jczq_handicap",
+        "opening_live_market_timestamps",
+        "confirmed_lineups",
+        "injuries_suspensions",
+        "referee",
+        "weather",
+        "prematch_xg",
+        "player_form",
+        "team_news",
+        "schedule_density_next_opponent_importance"
+      ],
+      "match_date_bjt": "2026-11-29",
+      "legacy_kickoff_utc": "2026-11-29T14:50:00Z",
+      "utc_conversion_audit": {
+        "legacy_minus_correct_hours": 0,
+        "corrected": false,
+        "rule": "BJT minus 8 hours"
+      },
+      "actual_score": "0-1",
+      "actual_half_time_score": "0-0",
+      "actual_hda": "away",
+      "result_verified": true,
+      "result_verified_at_bjt": "2026-11-30T10:11:47+08:00",
+      "primary_result_source": "Sportybell",
+      "result_source_urls": [
+        "https://sportybell.com/football/2026-11-29/"
+      ],
+      "result_source_refs": [
+        "turn701630view0"
+      ],
+      "match_id": null,
+      "competition_id": null,
+      "home_team_id": null,
+      "away_team_id": null,
+      "internal_id_status": "pending_SQLite_mapping",
+      "source_missing_fields": [
+        "internal_match_id",
+        "official_jczq_handicap",
+        "official_jczq_market_timestamp"
+      ]
+    }
+  ],
+  "audit": {
+    "legacy_utc_rows": 39,
+    "legacy_utc_plus_8h_late_rows": 37,
+    "legacy_utc_already_correct_rows": 2,
+    "corrected_utc_rows": 39,
+    "j1_exact_kickoff_minutes_updated": true,
+    "internal_match_ids_resolved": 0,
+    "sqlite_connection": "not_connected"
+  }
+}
