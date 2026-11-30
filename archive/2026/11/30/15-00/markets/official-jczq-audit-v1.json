@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "created_at_bjt": "2026-11-30T15:03:03+08:00",
+  "matches_in_prediction_window": 9,
+  "official_jczq_verified": 0,
+  "official_handicap_values": null,
+  "official_capture_timestamps": null,
+  "mapping_results": null,
+  "status": "All 9 matches are unable to verify for official Chinese Sports Lottery handicap markets. No third-party Asian handicap substituted. No second score used to infer handicap result.",
+  "third_party_context": [
+    {
+      "match": "Lecce-Atalanta",
+      "type": "European 1X2",
+      "displayed_current": {
+        "home": 4,
+        "draw": 3.8,
+        "away": 1.83
+      },
+      "displayed_open": {
+        "home": 3.89,
+        "draw": 4.04,
+        "away": 1.96
+      },
+      "source": "https://www.singlebet.net/odds/lecce-vs-atalanta-2026-11-30-3860165/",
+      "timestamp": "exact timestamp not exposed",
+      "warning": "same page has conflicting line movement text; not accepted as a verified movement series"
+    },
+    {
+      "match": "Lillestrøm-HamKam",
+      "type": "European 1X2",
+      "displayed_current": {
+        "home": 1.68,
+        "draw": 4.57,
+        "away": 4.75
+      },
+      "source": "https://kickoffscore.com/match/lillestrom-vs-ham-kam/1494815",
+      "timestamp_utc": "2026-11-29T14:35:00Z",
+      "warning": "stale relative to this 15:03 BJT refresh; opening quote unavailable"
+    },
+    {
+      "match": "Al-Wehda-Al-Najma",
+      "type": "European 1X2",
+      "displayed_current": {
+        "home": 2,
+        "draw": 3.5,
+        "away": 3.4
+      },
+      "displayed_open": {
+        "home": 1.95,
+        "draw": 3.8,
+        "away": 3.24
+      },
+      "source": "https://www.soccerbets.com/football/saudi-arabia/saudi-first-division/al-wehda-al-najma",
+      "timestamp": "page says checked about 2h before crawl; exact timestamp not exposed"
+    },
+    {
+      "match": "Al-Adalah-Al-Raed",
+      "type": "European 1X2",
+      "status": "no reliable current quote retrieved"
+    },
+    {
+      "match": "All five U17 matches",
+      "type": "market",
+      "status": "no reliable market quote retrieved"
+    }
+  ],
+  "official_source_check": {
+    "source": "https://www.sporttery.cn/",
+    "result": "Official public pages retrieved explain JZ handicap rules but no current fixture-level handicap value and timestamp for these matches were available in the retrieved pages.",
+    "rules_reference": "https://m.lottery.gov.cn/zs/wfjs/"
+  }
+}
