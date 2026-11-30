@@ -1,0 +1,332 @@
+{
+  "schema_version": "1.0",
+  "created_at_bjt": "2026-11-30T15:03:03+08:00",
+  "model_version": "SHADOW-POISSON-DC-R4.1",
+  "production_model_modified": false,
+  "frozen_validation_sample_modified": false,
+  "scope": "Domestic leagues and tracked other domestic leagues; 4 confirmed matches in the 6-12h window.",
+  "prediction_rule": "90-minute H/D/A and score matrix from independent venue-adjusted Poisson/DC lambdas; odds are context only, never the sole outcome driver.",
+  "predictions": [
+    {
+      "strategy_id": "S01",
+      "competition": "Serie A",
+      "match": "Lecce vs Atalanta",
+      "kickoff_utc": "2026-11-30T17:30:00Z",
+      "kickoff_bjt": "2026-12-01T01:30:00+08:00",
+      "time_to_kickoff_minutes": 627,
+      "model_version": "SHADOW-POISSON-DC-R4.1",
+      "lambda_home": 1.25,
+      "lambda_away": 1.6,
+      "dc_rho": -0.06,
+      "most_likely_scores": [
+        {
+          "score": "1-1",
+          "probability_pct": 12.3
+        },
+        {
+          "score": "1-2",
+          "probability_pct": 9.3
+        }
+      ],
+      "hda_pct": {
+        "home": 29.2,
+        "draw": 26,
+        "away": 44.8
+      },
+      "half_full_time": "客/客",
+      "my_confidence_pct": 35,
+      "data_completeness_pct": 78,
+      "p_total_goals_ge4_pct": 31.9,
+      "official_jczq": {
+        "status": "unavailable",
+        "handicap": null,
+        "source": null,
+        "captured_at": null,
+        "mapping": "not_computed"
+      },
+      "third_party_market_reference": {
+        "type": "European 1X2 only; not official Chinese Sports Lottery",
+        "current_displayed_odds": {
+          "home": 4,
+          "draw": 3.8,
+          "away": 1.83
+        },
+        "displayed_opening_odds": {
+          "home": 3.89,
+          "draw": 4.04,
+          "away": 1.96
+        },
+        "source": "https://www.singlebet.net/odds/lecce-vs-atalanta-2026-11-30-3860165/",
+        "captured_at": "2026-11-30 page crawl; exact quote timestamp not exposed",
+        "integrity_note": "Same page has a contradictory separate line-movement row; movement is not accepted as a reliable time series."
+      },
+      "predicted_tactics": {
+        "home": "4-3-3",
+        "away": "4-2-3-1",
+        "status": "third-party projected, not official"
+      },
+      "injuries_and_lineup": {
+        "home_absent": [
+          "Ivan Ilić",
+          "Mohamed Kaba",
+          "Santiago Pierotti"
+        ],
+        "home_doubtful": [
+          "Tiago Gabriel"
+        ],
+        "home_returning": [
+          "Amar Fatah",
+          "Konan N'Dri"
+        ],
+        "away_absent": [
+          "Marco Carnesecchi",
+          "Isak Hien",
+          "Odilon Kossounou",
+          "Thomas Pompei",
+          "Giacomo Raspadori"
+        ],
+        "official_lineup_confirmed": false
+      },
+      "referee": {
+        "name": "Mattia Drigo",
+        "status": "appointed in Italian media preview",
+        "source": "https://www.tuttomercatoweb.com/probabili-formazioni/lecce-atalanta-probabili-formazioni-elmas-cdk-rowe-spalle-krstovic-2298100"
+      },
+      "weather": {
+        "summary": "About 10°C, clear, negligible precipitation; wind NNE around 3.6 m/s",
+        "source": "https://www.meteoblue.com/en/weather/week/lecce_italy_3174953"
+      },
+      "recent_form": {
+        "home": "Lecce last five league results: L-D-L-L-L; last-five xG 0.90, xGA 1.55 per match.",
+        "away": "Atalanta last five league results: D-W-L-D-D; last-five xG 2.42, xGA 1.72 per match."
+      },
+      "schedule_and_motivation": "Atalanta played away in Bosnia on 26 Nov; four days to recover. Lecce next face Napoli on 5 Dec; Atalanta next visit Lazio on 6 Dec. No confirmed need for heavy rotation.",
+      "risk": "Atalanta away xG is only 1.08 per match across five away samples, while Lecce home xGA is 2.02; Atalanta's first-choice goalkeeper and several defenders are unavailable. Do not treat away win as high-confidence.",
+      "xg_inputs": "Supplier xG-Edge team-level pre-match estimates; see separate prematch-xg file."
+    },
+    {
+      "strategy_id": "S02",
+      "competition": "Eliteserien",
+      "match": "Lillestrøm SK vs HamKam",
+      "kickoff_utc": "2026-11-30T18:00:00Z",
+      "kickoff_bjt": "2026-12-01T02:00:00+08:00",
+      "time_to_kickoff_minutes": 657,
+      "model_version": "SHADOW-POISSON-DC-R4.1",
+      "lambda_home": 1.78,
+      "lambda_away": 1.4,
+      "dc_rho": -0.06,
+      "most_likely_scores": [
+        {
+          "score": "1-1",
+          "probability_pct": 11
+        },
+        {
+          "score": "2-1",
+          "probability_pct": 9.2
+        }
+      ],
+      "hda_pct": {
+        "home": 45.9,
+        "draw": 24.3,
+        "away": 29.7
+      },
+      "half_full_time": "主/主",
+      "my_confidence_pct": 37,
+      "data_completeness_pct": 80,
+      "p_total_goals_ge4_pct": 39.3,
+      "official_jczq": {
+        "status": "unavailable",
+        "handicap": null,
+        "source": null,
+        "captured_at": null,
+        "mapping": "not_computed"
+      },
+      "third_party_market_reference": {
+        "type": "European 1X2 only; not official Chinese Sports Lottery",
+        "odds": {
+          "home": 1.68,
+          "draw": 4.57,
+          "away": 4.75
+        },
+        "captured_at_utc": "2026-11-29T14:35:00Z",
+        "source": "https://kickoffscore.com/match/lillestrom-vs-ham-kam/1494815",
+        "opening_odds": "not exposed"
+      },
+      "predicted_tactics": {
+        "home": "4-1-4-1",
+        "away": "5-3-2",
+        "status": "third-party projected, not official"
+      },
+      "injuries_and_lineup": {
+        "home_absent": [
+          "E. Garnås",
+          "Y. Ibrahimaj (suspended)",
+          "D. Bassi"
+        ],
+        "away_absent": [
+          "M. Johnsgård",
+          "M. Ofkir"
+        ],
+        "away_doubtful": [
+          "D. Al Saed"
+        ],
+        "official_lineup_confirmed": false
+      },
+      "referee": {
+        "name": "Espen Eskås",
+        "status": "third-party match-page listing; official NFF confirmation not independently retrieved"
+      },
+      "weather": {
+        "summary": "About 4-5°C, overcast, light-rain risk; wind around 18 km/h",
+        "source": "https://www.yr.no/en/forecast/daily-table/1-222452/Norway/Akershus/Lillestr%C3%B8m/Lillestr%C3%B8m"
+      },
+      "recent_form": {
+        "home": "Last five Eliteserien matches: 5 wins, 0 draws, 0 losses; scored 11, conceded 4.",
+        "away": "Last five Eliteserien matches: 1 win, 2 draws, 2 losses; scored 5, conceded 7."
+      },
+      "schedule_and_motivation": "Lillestrøm 4th with 48 points, HamKam 11th with 31. Lillestrøm last played 21 Nov in the league and had a 26 Nov European fixture; HamKam last league match 21 Nov. Next league round is 6 Dec.",
+      "risk": "Lillestrøm's home last-five xG is 1.90 but xGA 2.10; five straight wins overstate the underlying chance balance. HamKam has more rest. High-goal tail remains material.",
+      "xg_inputs": "Supplier xG-Edge team-level pre-match estimates; see separate prematch-xg file."
+    },
+    {
+      "strategy_id": "S03",
+      "competition": "Saudi First Division",
+      "match": "Al-Wehda vs Al-Najma",
+      "kickoff_utc": "2026-11-30T15:15:00Z",
+      "kickoff_bjt": "2026-11-30T23:15:00+08:00",
+      "time_to_kickoff_minutes": 492,
+      "model_version": "SHADOW-POISSON-DC-R4.1",
+      "lambda_home": 1.55,
+      "lambda_away": 1.25,
+      "dc_rho": -0.06,
+      "most_likely_scores": [
+        {
+          "score": "1-1",
+          "probability_pct": 12.5
+        },
+        {
+          "score": "2-1",
+          "probability_pct": 9.1
+        }
+      ],
+      "hda_pct": {
+        "home": 43.6,
+        "draw": 26.4,
+        "away": 30
+      },
+      "half_full_time": "主/主",
+      "my_confidence_pct": 27,
+      "data_completeness_pct": 62,
+      "p_total_goals_ge4_pct": 30.8,
+      "official_jczq": {
+        "status": "unavailable",
+        "handicap": null,
+        "source": null,
+        "captured_at": null,
+        "mapping": "not_computed"
+      },
+      "third_party_market_reference": {
+        "type": "European 1X2 only; not official Chinese Sports Lottery",
+        "odds": {
+          "home": 2,
+          "draw": 3.5,
+          "away": 3.4
+        },
+        "opening_odds": {
+          "home": 1.95,
+          "draw": 3.8,
+          "away": 3.24
+        },
+        "source": "https://www.soccerbets.com/football/saudi-arabia/saudi-first-division/al-wehda-al-najma",
+        "captured_at": "page says checked about 2 hours before crawl; exact timestamp not exposed"
+      },
+      "predicted_tactics": {
+        "home": "4-2-3-1",
+        "away": "5-4-1",
+        "status": "third-party projected only"
+      },
+      "injuries_and_lineup": {
+        "status": "no reliable player-by-player injury feed found; official lineups not published"
+      },
+      "referee": {
+        "status": "not found"
+      },
+      "weather": {
+        "summary": "Mecca around 30°C, mostly clear, wind around 22 km/h; no rain indicated",
+        "source": "https://www.timeanddate.com/weather/saudi-arabia/mecca/ext"
+      },
+      "recent_form": {
+        "home": "Al-Wehda last five: 4 wins, 1 draw; league table 3rd, 24 points, 27:13 goals.",
+        "away": "Al-Najma last five: 3 wins, 1 draw, 1 loss; league table 5th, 20 points, 18:12 goals."
+      },
+      "schedule_and_motivation": "Both are in the promotion race. Next league fixtures are 7-8 Dec. A possible King's Cup tie involving Al-Wehda is listed by some sources but marked postponed by others; no rotation inference made.",
+      "risk": "Al-Wehda home unbeaten and Al-Najma close in the table; provider xG sample for these clubs is very small, so confidence is reduced.",
+      "xg_inputs": "Supplier preview estimates stored separately; sample/coverage insufficient for strong weighting."
+    },
+    {
+      "strategy_id": "S04",
+      "competition": "Saudi First Division",
+      "match": "Al-Adalah vs Al-Raed",
+      "kickoff_utc": "2026-12-01T14:30:00Z",
+      "kickoff_bjt": "2026-11-30T22:30:00+08:00",
+      "time_to_kickoff_minutes": 447,
+      "model_version": "SHADOW-POISSON-DC-R4.1",
+      "lambda_home": 1.45,
+      "lambda_away": 1,
+      "dc_rho": -0.06,
+      "most_likely_scores": [
+        {
+          "score": "1-1",
+          "probability_pct": 13.3
+        },
+        {
+          "score": "1-0",
+          "probability_pct": 11.8
+        }
+      ],
+      "hda_pct": {
+        "home": 46.7,
+        "draw": 28,
+        "away": 25.3
+      },
+      "half_full_time": "主/主",
+      "my_confidence_pct": 28,
+      "data_completeness_pct": 60,
+      "p_total_goals_ge4_pct": 23.2,
+      "official_jczq": {
+        "status": "unavailable",
+        "handicap": null,
+        "source": null,
+        "captured_at": null,
+        "mapping": "not_computed"
+      },
+      "third_party_market_reference": {
+        "type": "no reliable current market snapshot retrieved"
+      },
+      "predicted_tactics": {
+        "home": "3-4-1-2",
+        "away": "3-5-2",
+        "status": "third-party projected; another source has no reliable XI"
+      },
+      "injuries_and_lineup": {
+        "home": "no injuries listed in one feed",
+        "away": "Koffi Kouame listed with unknown injury by one feed",
+        "official_lineup_confirmed": false
+      },
+      "referee": {
+        "status": "not publicly announced"
+      },
+      "weather": {
+        "status": "no reliable hourly stadium forecast retrieved"
+      },
+      "recent_form": {
+        "home": "Last five listed: 2-2, 0-1, 3-1, 1-1, 2-3; one source's form ordering is newest-first.",
+        "away": "Last five listed: 0-1, 0-1, 0-2, 1-0, 0-4; weak recent scoring."
+      },
+      "schedule_and_motivation": "Both 9th/10th on 14 points; next league matches 7 Dec. No short turnaround detected.",
+      "risk": "Saudi First Division lower-tier data coverage is weaker; form feeds differ in sample ordering and no official referee/lineup is available.",
+      "xg_inputs": "Footboom team averages are provider model estimates; xCG field label is retained as published and not renamed to xGA."
+    }
+  ],
+  "confidence_definition": "my_confidence_pct = rounded max(H/D/A probability) multiplied by data_completeness_pct; this is a conservative internal confidence score, not a calibrated hit probability."
+}
