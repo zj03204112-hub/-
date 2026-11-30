@@ -1,0 +1,45 @@
+{
+  "run_date_bjt": "2026-11-30",
+  "run_time_bjt": "2026-11-30T15:03:03+08:00",
+  "task": "15:00 schedule refresh and strict 6-12h shadow prediction",
+  "schedule": {
+    "tracked_fixture_records": 41,
+    "bjt_2026_11_30": 13,
+    "bjt_2026_12_01": 28,
+    "prediction_window_matches": 9,
+    "home_away_or_status_conflicts": 9
+  },
+  "predictions": {
+    "total": 9,
+    "domestic_leagues": 4,
+    "national_team_u17": 5,
+    "official_jczq_verified": 0,
+    "official_lineups_confirmed": 0
+  },
+  "corrections": [
+    "Atalanta last-five sequence corrected to W-D-W-L-D (newest first).",
+    "Al-Adalah/Al-Raed xG corrected to Footboom's 10-match averages: xG 1.215/1.022 and xCG 0.887/1.087; provider label xCG preserved.",
+    "Al-Adalah projected formations corrected to 5-4-1 vs 3-5-2.",
+    "Ireland U17 λ corrected to 1.65/1.25 using group-stage goal profile; external model disagreement retained as risk.",
+    "Fixture file records CET-to-UTC/BJT correction; previous snapshot remains immutable."
+  ],
+  "missing": {
+    "official_jczq_handicap": "0/9 verified; all nine mappings unavailable",
+    "official_opening_to_current_jczq_series": "not retrieved",
+    "official_starting_lineups": "0/9 confirmed at 15:03 BJT",
+    "referee": "partial; not found for Al-Wehda, Al-Adalah or U17 fixtures",
+    "injuries": "partial; youth and some Saudi fixtures missing",
+    "weather": "partial; Lecce sources conflict; U17 exact match-hour and Al-Adalah forecast incomplete",
+    "professional_commentator_analysis": "no verified commentator analysis retrieved for these fixtures",
+    "sqlite": "not connected; no database write",
+    "internal_ids": "team_id, competition_id and match_id unresolved"
+  },
+  "protections": {
+    "v5_1_modified": false,
+    "frozen_validation_sample_modified": false,
+    "historical_predictions_overwritten": false,
+    "historical_weekly_xg_overwritten": false,
+    "postmatch_xg_leakage": 0
+  },
+  "github_readback_pending": true
+}
