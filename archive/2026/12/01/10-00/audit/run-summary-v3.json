@@ -1,0 +1,99 @@
+{
+  "schema_version": "daily-run-summary-v3",
+  "run_date_bjt": "2026-12-01",
+  "run_time_bjt": "2026-12-01T10:30:48+08:00",
+  "review_date_bjt": "2026-11-30",
+  "review": {
+    "confirmed_finished_matches": 26,
+    "prediction_snapshots": 13,
+    "no_snapshot": 13,
+    "ninety_minute_hda": {
+      "hits": 6,
+      "total": 13,
+      "accuracy_pct": 46.15
+    },
+    "first_score": {
+      "hits": 1,
+      "total": 13,
+      "accuracy_pct": 7.69
+    },
+    "second_score": {
+      "hits": 1,
+      "total": 13,
+      "accuracy_pct": 7.69
+    },
+    "half_full_time": {
+      "hits": 5,
+      "total": 13,
+      "accuracy_pct": 38.46
+    },
+    "brier_score_3class": 0.59321,
+    "log_loss": 0.99408,
+    "actual_draws": 3,
+    "draw_as_top_probability": 0,
+    "actual_total_goals_ge4": {
+      "matches": 8,
+      "total": 13
+    },
+    "candidate_scorelines_total_ge4": {
+      "count": 1,
+      "total": 26
+    },
+    "official_jczq_handicap_verified": 0,
+    "official_jczq_handicap_unverifiable": 13,
+    "risk_hit_rate": "not_scored_no_predeclared_binary_trigger"
+  },
+  "fixtures": {
+    "current_day": 24,
+    "current_day_completed": 6,
+    "current_day_upcoming": 18,
+    "next_day": 26,
+    "total": 50
+  },
+  "xg": {
+    "iso_week": "2026-W49",
+    "tracked_matches": 32,
+    "unique_matches_with_xg": 23,
+    "provider_records": 23,
+    "provider_count": 10,
+    "missing_matches": 9,
+    "coverage_pct": 71.88,
+    "team_week_snapshot_rows": 64,
+    "team_week_aggregate_rows": 64,
+    "measured_xg_records": 0,
+    "supplier_model_estimate_records": 23,
+    "own_model_estimate_records": 0,
+    "sum_xg": 67.33,
+    "sum_xga": 67.33,
+    "sum_xgd": 0,
+    "aggregation_recomputable": true
+  },
+  "markets": {
+    "official_jczq_verified": 0,
+    "official_jczq_unverifiable": 13,
+    "third_party_asian_substitution": 0
+  },
+  "data_access": {
+    "sqlite_connected": false,
+    "sqlite_write_completed": false,
+    "internal_ids_resolved": 0
+  },
+  "protections": {
+    "v5_1_modified": false,
+    "frozen_validation_sample_modified": false,
+    "historical_prediction_overwrite": 0,
+    "historical_xg_snapshot_overwrite": 0,
+    "postmatch_xg_leakage": 0
+  },
+  "corrections": [
+    "HT/FT hit count corrected after normalizing 主/平/客 to H/D/A.",
+    "Candidate scoreline tail count corrected after reading U17 score arrays.",
+    "The earlier xG summary's 2 missing entries did not include seven tracked matches without provider data; v5 explicitly lists all nine missing matches."
+  ],
+  "limitations": [
+    "Official JZ handicap values and opening-to-live timestamp series were not retrieved for the 13 reviewed snapshots.",
+    "SQLite is not connected; team_id, competition_id and match_id remain null pending mapping.",
+    "Nine W49 matches have no free, traceable post-match xG source; values remain blank.",
+    "Upcoming lineups, injuries, referee, weather, tactics, news and pre-match xG remain incomplete."
+  ]
+}
