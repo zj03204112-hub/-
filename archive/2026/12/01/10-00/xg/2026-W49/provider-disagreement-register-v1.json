@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "captured_at_bjt": "2026-12-01T10:03:01+08:00",
+  "iso_week": "2026-W49",
+  "comparisons": [
+    {
+      "match": "Lecce vs Atalanta",
+      "providers": [
+        {
+          "provider": "TotalOdds",
+          "home_xg": 1.56,
+          "away_xg": 1.8,
+          "source_ref": "turn477870view3"
+        },
+        {
+          "provider": "Shotify",
+          "home_xg": 1.67,
+          "away_xg": 1.8,
+          "source_ref": "turn154066search1"
+        }
+      ],
+      "status": "provider_difference_keep_separate"
+    },
+    {
+      "match": "Al-Okhdood vs Hajer",
+      "providers": [
+        {
+          "provider": "Kickly",
+          "home_xg": 0.83,
+          "away_xg": 1.45,
+          "source_ref": "turn807300search0"
+        },
+        {
+          "provider": "ScanGoal",
+          "home_xg": 0.83,
+          "away_xg": 1.45,
+          "source_ref": "turn807300search1"
+        }
+      ],
+      "status": "provider_agreement_keep_separate"
+    }
+  ],
+  "rule": "不同供应商分别保存，不求平均、不覆盖、不标记为实测。"
+}
